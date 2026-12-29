@@ -7,7 +7,7 @@ and first when every worker gets one.
 [Project page](https://audreylyu.github.io/bls-wage-story/) ·
 [Live app](https://behind-the-average-195621502085.us-central1.run.app) ·
 [Paper (PDF)](reports/report/report.pdf) ·
-[Video](https://youtu.be/peWPuoM-YkU)
+[Video](https://youtu.be/pv9YDlmgrOU)
 
 ![County and worker averages by sector, and how the ranking changes](reports/figures/paper/fig1_teaser.png)
 
