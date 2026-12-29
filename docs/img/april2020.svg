@@ -56,15 +56,15 @@ L 410.24041 95.292531
       <defs>
        <path id="m9a2d6e909b" d="M 0 0 
 L 0 3 
-" style="stroke: #191919; stroke-width: 0.8"/>
+" style="stroke: #12123a; stroke-width: 0.8"/>
       </defs>
       <g>
-       <use xlink:href="#m9a2d6e909b" x="145.018723" y="228.250283" style="fill: #191919; stroke: #191919; stroke-width: 0.8"/>
+       <use xlink:href="#m9a2d6e909b" x="145.018723" y="228.250283" style="fill: #12123a; stroke: #12123a; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_1">
       <!-- 2020 -->
-      <g style="fill: #191919" transform="translate(133.340754 242.39457) scale(0.105 -0.105)">
+      <g style="fill: #12123a" transform="translate(133.340754 242.39457) scale(0.105 -0.105)">
        <defs>
         <path id="ArialMT-15" d="M 3222 541 
 L 3222 0 
@@ -127,12 +127,12 @@ z
     <g id="xtick_2">
      <g id="line2d_3">
       <g>
-       <use xlink:href="#m9a2d6e909b" x="320.856306" y="228.250283" style="fill: #191919; stroke: #191919; stroke-width: 0.8"/>
+       <use xlink:href="#m9a2d6e909b" x="320.856306" y="228.250283" style="fill: #12123a; stroke: #12123a; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_2">
       <!-- 2021 -->
-      <g style="fill: #191919" transform="translate(309.178337 242.39457) scale(0.105 -0.105)">
+      <g style="fill: #12123a" transform="translate(309.178337 242.39457) scale(0.105 -0.105)">
        <defs>
         <path id="ArialMT-14" d="M 2384 0 
 L 1822 0 
@@ -161,15 +161,15 @@ z
       <defs>
        <path id="mb2d82f564e" d="M 0 0 
 L -3 0 
-" style="stroke: #191919; stroke-width: 0.8"/>
+" style="stroke: #12123a; stroke-width: 0.8"/>
       </defs>
       <g>
-       <use xlink:href="#mb2d82f564e" x="39.78041" y="212.608195" style="fill: #191919; stroke: #191919; stroke-width: 0.8"/>
+       <use xlink:href="#mb2d82f564e" x="39.78041" y="212.608195" style="fill: #12123a; stroke: #12123a; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_3">
       <!-- 85 -->
-      <g style="fill: #191919" transform="translate(21.602441 216.430338) scale(0.105 -0.105)">
+      <g style="fill: #12123a" transform="translate(21.602441 216.430338) scale(0.105 -0.105)">
        <defs>
         <path id="ArialMT-1b" d="M 1131 2484 
 Q 781 2613 612 2850 
@@ -245,12 +245,12 @@ z
     <g id="ytick_2">
      <g id="line2d_5">
       <g>
-       <use xlink:href="#mb2d82f564e" x="39.78041" y="173.502973" style="fill: #191919; stroke: #191919; stroke-width: 0.8"/>
+       <use xlink:href="#mb2d82f564e" x="39.78041" y="173.502973" style="fill: #12123a; stroke: #12123a; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_4">
       <!-- 90 -->
-      <g style="fill: #191919" transform="translate(21.602441 177.325117) scale(0.105 -0.105)">
+      <g style="fill: #12123a" transform="translate(21.602441 177.325117) scale(0.105 -0.105)">
        <defs>
         <path id="ArialMT-1c" d="M 350 1059 
 L 891 1109 
@@ -296,12 +296,12 @@ z
     <g id="ytick_3">
      <g id="line2d_6">
       <g>
-       <use xlink:href="#mb2d82f564e" x="39.78041" y="134.397752" style="fill: #191919; stroke: #191919; stroke-width: 0.8"/>
+       <use xlink:href="#mb2d82f564e" x="39.78041" y="134.397752" style="fill: #12123a; stroke: #12123a; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_5">
       <!-- 95 -->
-      <g style="fill: #191919" transform="translate(21.602441 138.219896) scale(0.105 -0.105)">
+      <g style="fill: #12123a" transform="translate(21.602441 138.219896) scale(0.105 -0.105)">
        <use xlink:href="#ArialMT-1c"/>
        <use xlink:href="#ArialMT-18" transform="translate(55.609375 0)"/>
       </g>
@@ -310,12 +310,12 @@ z
     <g id="ytick_4">
      <g id="line2d_7">
       <g>
-       <use xlink:href="#mb2d82f564e" x="39.78041" y="95.292531" style="fill: #191919; stroke: #191919; stroke-width: 0.8"/>
+       <use xlink:href="#mb2d82f564e" x="39.78041" y="95.292531" style="fill: #12123a; stroke: #12123a; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_6">
       <!-- 100 -->
-      <g style="fill: #191919" transform="translate(15.763457 99.114675) scale(0.105 -0.105)">
+      <g style="fill: #12123a" transform="translate(15.763457 99.114675) scale(0.105 -0.105)">
        <use xlink:href="#ArialMT-14"/>
        <use xlink:href="#ArialMT-13" transform="translate(55.609375 0)"/>
        <use xlink:href="#ArialMT-13" transform="translate(111.21875 0)"/>
@@ -325,12 +325,12 @@ z
     <g id="ytick_5">
      <g id="line2d_8">
       <g>
-       <use xlink:href="#mb2d82f564e" x="39.78041" y="56.18731" style="fill: #191919; stroke: #191919; stroke-width: 0.8"/>
+       <use xlink:href="#mb2d82f564e" x="39.78041" y="56.18731" style="fill: #12123a; stroke: #12123a; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_7">
       <!-- 105 -->
-      <g style="fill: #191919" transform="translate(15.763457 60.009453) scale(0.105 -0.105)">
+      <g style="fill: #12123a" transform="translate(15.763457 60.009453) scale(0.105 -0.105)">
        <use xlink:href="#ArialMT-14"/>
        <use xlink:href="#ArialMT-13" transform="translate(55.609375 0)"/>
        <use xlink:href="#ArialMT-18" transform="translate(111.21875 0)"/>
@@ -340,12 +340,12 @@ z
     <g id="ytick_6">
      <g id="line2d_9">
       <g>
-       <use xlink:href="#mb2d82f564e" x="39.78041" y="17.082088" style="fill: #191919; stroke: #191919; stroke-width: 0.8"/>
+       <use xlink:href="#mb2d82f564e" x="39.78041" y="17.082088" style="fill: #12123a; stroke: #12123a; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_8">
       <!-- 110 -->
-      <g style="fill: #191919" transform="translate(16.542754 20.904232) scale(0.105 -0.105)">
+      <g style="fill: #12123a" transform="translate(16.542754 20.904232) scale(0.105 -0.105)">
        <use xlink:href="#ArialMT-14"/>
        <use xlink:href="#ArialMT-14" transform="translate(48.1875 0)"/>
        <use xlink:href="#ArialMT-13" transform="translate(103.796875 0)"/>
@@ -354,7 +354,7 @@ z
     </g>
     <g id="text_9">
      <!-- Index (Feb 2020 = 100) -->
-     <g style="fill: #191919" transform="translate(9.448301 172.17147) rotate(-90) scale(0.11 -0.11)">
+     <g style="fill: #12123a" transform="translate(9.448301 172.17147) rotate(-90) scale(0.11 -0.11)">
       <defs>
        <path id="ArialMT-2c" d="M 597 0 
 L 597 4581 
@@ -584,7 +584,7 @@ L 349.201708 54.46087
 L 364.095055 49.254149 
 L 378.507972 44.047427 
 L 393.401319 40.484933 
-" clip-path="url(#pb0b5efb485)" style="fill: none; stroke: #191919; stroke-width: 1.8; stroke-linecap: round"/>
+" clip-path="url(#pb0b5efb485)" style="fill: none; stroke: #12123a; stroke-width: 1.8; stroke-linecap: round"/>
    </g>
    <g id="line2d_11">
     <path d="M 56.619501 102.256302 
@@ -611,17 +611,17 @@ L 349.201708 136.689994
 L 364.095055 134.866882 
 L 378.507972 132.412102 
 L 393.401319 128.534781 
-" clip-path="url(#pb0b5efb485)" style="fill: none; stroke: #b64342; stroke-width: 1.8; stroke-linecap: round"/>
+" clip-path="url(#pb0b5efb485)" style="fill: none; stroke: #e8321a; stroke-width: 1.8; stroke-linecap: round"/>
    </g>
    <g id="patch_4">
     <path d="M 39.78041 228.250283 
 L 39.78041 1.44 
-" style="fill: none; stroke: #191919; stroke-width: 0.9; stroke-linejoin: miter; stroke-linecap: square"/>
+" style="fill: none; stroke: #12123a; stroke-width: 0.9; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="patch_5">
     <path d="M 39.78041 228.250283 
 L 410.24041 228.250283 
-" style="fill: none; stroke: #191919; stroke-width: 0.9; stroke-linejoin: miter; stroke-linecap: square"/>
+" style="fill: none; stroke: #12123a; stroke-width: 0.9; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="patch_6">
     <path d="M 236.730976 35.904467 
@@ -630,7 +630,7 @@ Q 213.67034 44.68913 190.609703 53.473793
    </g>
    <g id="text_10">
     <!-- Avg. hourly earnings -->
-    <g style="fill: #191919" transform="translate(227.172348 19.646255) scale(0.0986 -0.0986)">
+    <g style="fill: #12123a" transform="translate(227.172348 19.646255) scale(0.0986 -0.0986)">
      <defs>
       <path id="ArialMT-24" d="M -9 0 
 L 1750 4581 
@@ -925,7 +925,7 @@ z
      <use xlink:href="#ArialMT-56" transform="translate(859.75 0)"/>
     </g>
     <!-- +5.3% vs Feb -->
-    <g style="fill: #191919" transform="translate(227.172348 30.377864) scale(0.0986 -0.0986)">
+    <g style="fill: #12123a" transform="translate(227.172348 30.377864) scale(0.0986 -0.0986)">
      <defs>
       <path id="ArialMT-e" d="M 1603 741 
 L 1603 1997 
@@ -1040,11 +1040,11 @@ z
    <g id="patch_7">
     <path d="M 235.236948 196.235369 
 Q 212.959467 201.675821 190.681986 207.116274 
-" style="fill: none; stroke: #b64342; stroke-width: 0.6; stroke-linecap: round"/>
+" style="fill: none; stroke: #e8321a; stroke-width: 0.6; stroke-linecap: round"/>
    </g>
    <g id="text_11">
     <!-- Payroll jobs -->
-    <g style="fill: #b64342" transform="translate(239.183111 186.234498) scale(0.0986 -0.0986)">
+    <g style="fill: #e8321a" transform="translate(239.183111 186.234498) scale(0.0986 -0.0986)">
      <defs>
       <path id="ArialMT-33" d="M 494 0 
 L 494 4581 
@@ -1104,7 +1104,7 @@ z
      <use xlink:href="#ArialMT-56" transform="translate(466.875 0)"/>
     </g>
     <!-- −14.4% -->
-    <g style="fill: #b64342" transform="translate(239.183111 196.966106) scale(0.0986 -0.0986)">
+    <g style="fill: #e8321a" transform="translate(239.183111 196.966106) scale(0.0986 -0.0986)">
      <defs>
       <path id="ArialMT-ed" d="M 3381 1997 
 L 356 1997 
