@@ -1,0 +1,12 @@
+Public wage statistics are averages, and readers take them to describe a typical worker. An average, however,
+is a weighting choice: the same county data can give one vote to every county or one vote to every worker, and
+the two answers need not agree. We re-examine the typical-worker reading of public U.S.\ Bureau of Labor Statistics
+data at three scales (time, place and position on the pay ladder) by computing paired estimands that change who
+gets the vote, decomposing their gap, reconciling them with official totals, and auditing what a county's structure
+alone can predict. The two votes disagree most where pay is concentrated. Tech's typical worker earns \TechGap\% more
+than its typical county pays because \TechHalf{} counties pay half of the tech payroll that BLS publishes by county,
+so tech ranks seventh among 19 sectors by county and first by worker. Between February and April 2020, average
+hourly pay rose \AprPay\% while \AprJobs\% of payroll jobs disappeared. A gradient-boosting model predicts the log
+sector wages of \NTestCounties{} unseen counties with $R^2=\TestRtwo$ (95\% CI \RtwoCI), and scored with one vote
+per worker its error is half that of the best baseline. We release a tested pipeline and an animated narrative
+application, and we argue that every wage statistic should name the unit that gets the vote.

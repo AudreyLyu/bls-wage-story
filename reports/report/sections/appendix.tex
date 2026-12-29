@@ -1,0 +1,82 @@
+\clearpage\raggedbottom
+\onecolumn
+\appendix
+\section{Cleaning log and full result tables}\label{sec:appendix-tables}
+\begin{table}[htbp]\centering\scriptsize
+\caption{The \NCleanSteps{} cleaning steps, generated from the pipeline's own log (step S8 has a county and a metro part).
+After S5 the 3,143 all-industry county rows move to a separate county-total table, so the county-sector table has
+40,191 rows from S8a on; nothing is deleted.}\label{tab:clean}
+\input{../generated/tab_cleaning.tex}
+\end{table}
+
+\begin{table}[htbp]\centering\footnotesize\setlength{\tabcolsep}{5pt}
+\caption{Typical county (median of county weekly wages) vs typical worker (employment-weighted mean) by sector, QCEW
+2024, with the county mean and the employment-weighted median. ``Weighting only'' is the change of vote in
+\cref{eq:split} (worker mean over county mean). Focus sectors in bold; ranks are among the 19 private sectors;
+$^{*}$all industries includes government.}\label{tab:gap}
+\resizebox{\textwidth}{!}{\input{../generated/tab_gap.tex}}
+\end{table}
+
+\begin{table}[htbp]\centering\footnotesize\setlength{\tabcolsep}{5pt}
+\caption{County-built weighted average vs the official national figure, and where the missing workers are
+(\cref{eq:rec}). Suppressed employment and its weekly wage are residuals (official minus disclosed minus
+unknown-county).}\label{tab:rec}
+\input{../generated/tab_reconcile.tex}
+\end{table}
+
+\begin{table}[htbp]\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\caption{Payroll concentration across disclosed counties (all industries, including government, is the baseline).}\label{tab:conc}
+\input{../generated/tab_concentration.tex}
+\end{table}
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=0.5\textwidth]{\FigDir/fig_error_by_sector.pdf}
+\caption{\textbf{Small-cell sectors are hardest to predict.} Prediction error of gradient boosting on held-out
+counties by sector (box: 25--75th percentile; whiskers: 10--90th), sorted by the 10--90th percentile spread.}\label{fig:error}
+\end{figure}
+
+\FloatBarrier
+\section{Chart inventory}\label{sec:inventory}
+\begin{table}[htbp]\centering\footnotesize
+\caption{The application's 19 interactive story charts in page order (15 distinct chart types), the research
+question each answers, and its controls. The prediction tool adds a benchmark dot plot and a what-if curve.}\label{tab:inventory}
+\begin{tabular}{@{}l l l >{\raggedright\arraybackslash}p{7.6cm}@{}}
+\toprule
+ID & Chart type & RQ & Controls and interaction \\\midrule
+H0 & Strip plot with paired estimands & RQ2 & focus sector (dots animate between sectors) \\
+A1 & Indexed multi-series line & RQ1 & price category, date window \\
+A2 & Ranked horizontal bar & RQ1 & year pair \\
+A6 & Animated bar race & RQ1 & play, pause, month slider; autoplay on scroll \\
+A3 & Calendar heatmap & RQ1 & metric (unemployment, monthly inflation, quits per layoff) \\
+A4 & Small multiples & RQ1 & levels vs year-over-year change \\
+A5 & Grouped bar & RQ1 & highlighted flow \\
+P1 & Choropleth map & RQ2 & sector, state, national or state extent \\
+P2 & Violin and box with weighted marker & RQ2 & sectors \\
+P3 & Dumbbell & RQ2 & sort order \\
+P4 & Concentration curve & RQ2 & sectors \\
+P5 & Histogram with marginal box & RQ2 & sector, state \\
+P6 & Scatter with $y=x$ reference & RQ2 & sector; click a state to cross-filter the page \\
+O1 & Range plot (10th--90th percentile) & RQ3 & occupation family, sort, number of occupations \\
+O2 & Bubble chart (log $x$) & RQ4 & occupation, employment floor, highlighted state \\
+M1 & Model comparison with CV error bars & RQ5 & metric \\
+M2 & Predicted vs actual (log--log) & RQ5 & model, sector \\
+M3 & Permutation importance & RQ5 & -- \\
+M4 & Error distribution by sector (box plots) & RQ5 & model \\\bottomrule
+\end{tabular}
+\end{table}
+
+\FloatBarrier
+\section{Reproducing the results}\label{sec:repro}
+\begin{verbatim}
+conda env create -f environment.yml && conda activate bls-wage-story
+pip install -e . --no-deps
+make fetch        # download raw BLS data (cached after the first run)
+make data         # cleaning S1-S9, features, county-worker tables (~1 s)
+make model        # grouped CV of 3 models + 2 baselines            (~2 min)
+make experiments  # bootstrap CIs, ablation, protocols, curves      (~6 min)
+make test         # automated checks
+make figures      # app charts (PNG/PDF) and paper figures (matplotlib)
+make report       # tables + numbers for this paper, then PDF
+make app          # http://127.0.0.1:8050
+\end{verbatim}
+Notebooks: 01 audit, 02 cleaning, 03 county vs worker, 04 visual story, 05 modeling, 06 experiments (all executed with outputs).

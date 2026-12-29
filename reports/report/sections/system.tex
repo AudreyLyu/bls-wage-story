@@ -1,0 +1,40 @@
+\section{The Narrative Application}\label{sec:system}
+\begin{figure*}[t]\centering
+\begin{minipage}[c]{0.49\textwidth}\includegraphics[width=\linewidth]{../figures/app/app_hero.png}\end{minipage}\hfill
+\begin{minipage}[c]{0.49\textwidth}\includegraphics[width=\linewidth]{../figures/app/app_tool_top.png}\end{minipage}
+\caption{\textbf{The application.} Left: the overview opens on the core finding; each dot is a county, and switching
+sectors animates every county to its new wage while the two averages move. Right: the prediction tool fills in a real
+county's structure and returns the model's prediction with its 80\% interval and state and national
+benchmarks.}\label{fig:app}
+\end{figure*}
+
+The findings are delivered as a multi-page Plotly Dash application~\cite{plotly2015collaborative,plotly2024dash}
+(\cref{fig:app}) with an overview, one page per act, a methods page and conclusions. Its structure follows the
+``martini glass'' of narrative visualization~\cite{segel2010narrative}: each act opens with an author-driven claim,
+and an \emph{explore} section with sticky sector and state filters hands control to the reader.
+
+\textbf{Chart anatomy.} Every chart card carries a claim headline, a subtitle that states units, controls placed
+above the chart, a live \emph{reading} line that restates the current selection in words, a dated source caption,
+a written interpretation and a \emph{show data table} twin. Nineteen interactive charts cover 15 distinct chart
+types, from the indexed line and the calendar heatmap to the concentration curve and the predicted-vs-actual plot
+(\cref{tab:inventory}, appendix); the state scatter also cross-filters the page.
+
+\textbf{Color as identity.} The five focus sectors keep one color everywhere, including the figures of this paper.
+We chose the colors computationally: among all five-hue subsets of a reference palette, ours is one of two that pass
+all-pairs separation under simulated color-vision deficiency in light mode (worst $\Delta E$ 8.3 in OKLab), and
+because two hues fall below 3:1 contrast, every chart has direct labels and a table
+view~\cite{okabe2008color,harrower2003colorbrewer}. Charts not about sectors use an emphasis system (ink, gray and
+one violet accent), and no chart has two value axes.
+
+\textbf{Motion with a purpose.} Animation is used where change is the message~\cite{heer2007animated}. Controls
+tween between states instead of redrawing, so readers can follow which bars moved; lines draw themselves and bars
+grow from their baseline when a chart first enters the viewport; the real-pay race replays 83 months of real wages
+in about eleven seconds and plays on its own the first time it is seen; headline numbers count up; and the prediction tool tweens from the previous prediction to
+the next. Because animation is weaker than static display for analysis~\cite{robertson2008effectiveness}, every
+animated view has a static counterpart, and all motion is disabled when the operating system requests reduced
+motion.
+
+\textbf{Engineering.} Chart functions are pure and return both the figure and its data table, so the application,
+the notebooks and the static exports share code. Responses are compressed (the county map update shrinks from 1.46
+to 0.40\,MB), the layout was checked for horizontal overflow at 390 and 1,280 pixels with device emulation, and
+tests call every callback, including edge cases such as a state without disclosed counties.

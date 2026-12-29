@@ -1,0 +1,88 @@
+\section{Method}\label{sec:method}
+\Cref{fig:pipeline} shows the system. One Python package cleans the data, computes every estimand, trains the
+models and draws every chart, so the application, the notebooks and this paper report identical numbers.
+
+\begin{figure*}[t]\centering
+\begin{tikzpicture}[every node/.style={font=\footnotesize, align=center},
+  box/.style={draw=ink2, rounded corners=3pt, minimum height=9.5mm, minimum width=23mm, inner sep=3pt, fill=white},
+  hl/.style={box, draw=accent, fill=plane, line width=0.7pt}, arr/.style={-{Latex[length=2mm]}, ink2, line width=0.6pt}]
+\node[box] (fetch) at (0,0) {\texttt{fetch.py}\\BLS API, QCEW, OEWS};
+\node[box] (raw)   at (3.0,0) {\texttt{data/raw}\\CSV + cache};
+\node[hl]  (pipe)  at (6.0,0) {\texttt{pipeline.py}\\cleaning S1--S9};
+\node[box] (proc)  at (9.0,0) {\texttt{data/processed}\\parquet + log};
+\node[hl]  (est)   at (12.0,0.95) {\texttt{concentration.py}\\paired estimands};
+\node[hl]  (model) at (12.0,-0.95) {\texttt{modeling.py}\\\texttt{experiments.py}};
+\node[box] (viz)   at (15.3,0.95) {\texttt{viz/}, \texttt{paperfig.py}\\\texttt{story.py}};
+\node[box] (app)   at (15.3,-0.95) {Dash application\\7 pages, 19 charts};
+\draw[arr] (fetch)--(raw); \draw[arr] (raw)--(pipe); \draw[arr] (pipe)--(proc);
+\draw[arr] (proc.east)--++(0.35,0)|-(est.west); \draw[arr] (proc.east)--++(0.35,0)|-(model.west);
+\draw[arr] (est)--(viz); \draw[arr] (model)--(app); \draw[arr] (viz)--(app); \draw[arr] (model.north east)--(viz.south west);
+\node[font=\scriptsize\itshape, text=ink2] at (6.0,-1.05) {31 automated tests guard cleaning rules,\\the two averages, charts, model and every app callback};
+\end{tikzpicture}
+\caption{\textbf{One tested package feeds every output.} Raw BLS files are cleaned once into processed tables; the
+highlighted modules compute the paired estimands, train and audit the models, and every output (application,
+notebooks and this paper) calls the same functions on the same files, so all of them report identical
+numbers.}\label{fig:pipeline}
+\end{figure*}
+
+\subsection{Paired estimands}
+Let $c$ index the counties with disclosed data for sector $s$, with employment $e_{c}$, annual payroll $p_{c}$ and
+average weekly wage $w_{c}=p_{c}/(52\,e_{c})$. We compare
+\begin{equation}
+\underbrace{\tilde{w}_s=\operatorname*{median}_{c}\,w_{c}}_{\text{one county, one vote}}
+\qquad\text{and}\qquad
+\underbrace{\bar{w}_s=\frac{\sum_c p_{c}}{52\sum_c e_{c}}=\sum_c \frac{e_c}{\sum_{c'} e_{c'}}\,w_c}_{\text{one worker, one vote}},
+\label{eq:paired}
+\end{equation}
+and report the gap $g_s=100\,(\bar{w}_s/\tilde{w}_s-1)$. ``Typical worker'' is shorthand for the
+employment-weighted average; because \cref{eq:paired} also swaps a median for a mean, we split the gap with the
+unweighted county mean $\hat{w}_s$,
+\begin{equation}
+1+g_s=\underbrace{\hat{w}_s/\tilde{w}_s}_{\text{skew across counties}}\times\underbrace{\bar{w}_s/\hat{w}_s}_{\text{change of vote}},
+\label{eq:split}
+\end{equation}
+where the second factor exceeds one exactly when high-wage counties are also large. As a robustness check we also
+report the employment-weighted \emph{median} county wage, a typical worker that is not a mean. We verify the
+implementation against a two-county example (\$1,000 vs \$1,490) in a unit test.
+\textbf{Concentration.} Ranking counties by payroll, we report $N_{50}(s)$, the number of counties that together pay
+half of sector $s$'s disclosed county payroll, and repeat it against the official national total.
+\textbf{Reconciliation.} BLS publishes its own national row (\texttt{US000}). We decompose national employment as
+\begin{equation}
+E^{\text{US000}}_s=\underbrace{\textstyle\sum_c e_c}_{\text{disclosed counties}}+\underbrace{E^{\text{XX999}}_s}_{\text{no county assigned}}+\underbrace{E^{\text{supp}}_s}_{\text{suppressed (residual)}},
+\label{eq:rec}
+\end{equation}
+and payroll in the same way. Suppressed employment is the residual, so \cref{eq:rec} is an accounting identity rather
+than a test; it is informative because the unknown-county term is observed directly and because the residual must
+vanish when nothing is suppressed, which is the case for all industries combined.
+
+\textbf{Time and position.} For RQ1 we index earnings and prices to a common base month and deflate sector earnings
+by CPI-U; the April 2020 test compares the average with the size of the workforce it averages. For RQ3 we compute
+each occupation's 90/10 percentile ratio; for RQ4 we correlate the log location quotient with the metro pay
+premium (metro median over national median, minus one) across metros, for every occupation present in at least
+20 metros with at least 1,000 workers each.
+
+\subsection{Predictive audit}
+\textbf{Task.} One row is a county-sector ($n=\NCountySectorRows$ rows in 3,129 counties); the target is the log
+weekly wage, because wages are right-skewed and errors are multiplicative; every cell gets one vote, and we also
+score the held-out cells with one vote per worker (employment weights). \textbf{Features} describe structure
+only: sector, state, log workers per establishment, log sector employment, the sector's share of county jobs, log
+county employment and log jobs per square mile. \textbf{Leakage.} We exclude payroll, annual pay, outlier flags
+computed from the wage and the county's all-industry wage, which contains the sector's own
+payroll~\cite{kaufman2012leakage}. \textbf{Split.} Each county contributes about 13 correlated rows, so we hold out
+\NTestCounties{} whole counties (20\%) and tune by five-fold cross-validation grouped by county inside the remaining
+\NTrainCounties~\cite{roberts2017cross}. \textbf{Models.} Two group-median baselines (sector; sector $\times$ state),
+ridge regression on one-hot and scaled features, a random forest and histogram gradient boosting with native
+categorical splits, each tuned on a grid. \textbf{Selection.} We take the lowest cross-validated RMSE but prefer the
+simplest model whose error lies within one fold standard deviation of the best, a more lenient variant of the
+one-standard-error rule~\cite{hastie2009elements}, ordering complexity as ridge, gradient boosting, random forest by
+model size. \textbf{Uncertainty.} Held-out metrics carry 95\%
+intervals from a county-cluster bootstrap with $B=\Boot$ resamples~\cite{field2007bootstrapping}; model comparisons
+use paired differences on the same resampled counties. \textbf{Intervals.} An 80\% prediction interval adds the
+10th and 90th percentiles of each sector's five-fold out-of-fold residuals on training counties to the prediction.
+This CV+-style construction~\cite{barber2021predictive}, conditioned on sector in the spirit of conformal
+prediction~\cite{vovk2005algorithmic,lei2018distribution}, has no finite-sample guarantee here, so we report its
+coverage empirically. \textbf{Analyses.} All design choices were fixed before the held-out counties were scored; the analyses below reuse
+them for diagnosis only. We ablate feature groups by refitting the tuned model without them, compare validation
+protocols over five repeated outer splits, trace a learning curve over training counties, check interval calibration
+at six nominal levels, and read the fitted model with permutation importance on held-out
+counties~\cite{fisher2019all} and partial dependence on training counties.

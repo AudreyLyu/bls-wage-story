@@ -1,0 +1,12 @@
+train 32,224 rows / 2,503 counties | test 7,967 rows / 626 counties
+  Ridge regression             CV RMSE 0.2498 ± 0.0043  {'model__alpha': 1}
+  Random forest                CV RMSE 0.2420 ± 0.0041  {'model__max_features': 0.7, 'model__min_samples_leaf': 5}
+  Gradient boosting (HistGB)   CV RMSE 0.2314 ± 0.0047  {'model__l2_regularization': 1.0, 'model__learning_rate': 0.02, 'model__max_iter': 800, 'model__max_leaf_nodes': 31}
+selection: lowest CV RMSE: Gradient boosting (HistGB) (0.2314); one-SE threshold 0.2362; selected the simplest model under it: Gradient boosting (HistGB)
+80% interval coverage on test counties: 80.6%
+                          model  rmse_log  mae_usd  r2_log  median_ape_pct  within_20pct
+     Gradient boosting (HistGB)     0.235  186.824   0.781          11.452        72.210
+                  Random forest     0.245  198.351   0.761          12.503        69.399
+               Ridge regression     0.257  206.662   0.738          12.890        67.792
+Baseline: sector × state median     0.282  233.279   0.685          14.753        62.156
+        Baseline: sector median     0.301  250.926   0.639          16.188        59.395

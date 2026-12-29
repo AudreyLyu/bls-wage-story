@@ -1,0 +1,44 @@
+\section{Data and Preprocessing}\label{sec:data}
+\Cref{tab:data} lists the sources, all public BLS releases: CPI-U and CES average hourly earnings
+(monthly), JOLTS turnover (monthly), QCEW county wages by NAICS sector (2024 annual averages) and OEWS
+occupational wage percentiles for the nation and for metro areas (May 2024)~\cite{bls2025consumer,bls2025current,
+bls2026job,bls2026quarterly,bls2026occupational}.
+
+\begin{table}[t]\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\caption{Data sources. All are public; \cref{sec:repro} gives the download command.}\label{tab:data}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.05cm} >{\raggedright\arraybackslash}p{3.85cm} >{\raggedright\arraybackslash}p{1.9cm}@{}}
+\toprule
+Program & Content & Grain \\\midrule
+CPI, CES, CPS, JOLTS & prices (5 indexes), hourly earnings (7 series), payrolls, unemployment, openings, hires, quits, layoffs & monthly, 2014--2025 \\
+QCEW & establishments, employment, payroll, weekly wage; official \texttt{US000} and state rows & county $\times$ 19 sectors, 2024 \\
+OEWS national & employment, wage percentiles (10th--90th) & 831 occupations \\
+OEWS metro & the same, plus location quotient & \NMetros{} metros $\times$ occupation \\
+ECI (robustness) & private wages and salaries index, fixed job mix & quarterly 2018--2025 \\
+Census TIGER & 2024 county boundaries (Connecticut planning regions) & \NCounties{} counties \\\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Acquisition.} The selection follows the questions: seven CES earnings series (so that RQ1 can ask \emph{whose}
+pay kept up), all 19 private two-digit NAICS sectors (a ranking needs every sector), a 2014 start
+(so that year-over-year changes exist from January 2015) and BLS's official national and state rows (for
+reconciliation). Every raw download is cached on disk. Auditing the raw files also exposed a silent trap: the
+OEWS metro archive holds a nonmetropolitan workbook and a metropolitan one, and since BLS re-published the archive
+the first file is the nonmetro one. Reading the first workbook therefore gives a ``metro'' table of 137
+rural areas instead of \NMetros{} metros. We select the workbook by name and assert \texttt{area\_type == 4}.
+
+\textbf{Cleaning pipeline.} Every step answers a problem we measured in the audit (notebook~01), and the pipeline
+writes its own evidence log, which the application displays verbatim (full log in \cref{tab:clean}, appendix). Four
+decisions shape the results.
+\emph{(i) The October 2025 gap is never filled.} CPI and the household survey were not collected during the 2025
+funding lapse. Forward-filling would print 0.00\% inflation for October and assign two months of price growth to
+November, so we keep missing values, compute every change with \texttt{fill\_method=None} and mark the gap on
+every chart.
+\emph{(ii) Missing OEWS wages mean three different things.} A suppressed value is unknown, a top-coded percentile
+means ``at least \$239,200'' (45 occupations), and a pay-basis gap is structural; we flag each case and treat
+top-coded 90/10 ratios as lower bounds.
+\emph{(iii) SOC aggregation levels are never mixed,} because summing all five levels counts every worker five times.
+\emph{(iv) Extreme location quotients are often real.} An employment floor of 1,000 workers removes small-sample
+spikes, but genuine clusters such as carpet makers in Dalton, Georgia (LQ 366) remain, so we plot LQ on a log axis
+rather than clipping it. Feature engineering adds CPI-deflated real wages, quits per layoff, workers per
+establishment, a sector's share of county jobs, within-occupation 90/10 ratios and a metro pay premium. The pipeline
+runs in about one second and is guarded by 31 automated tests.

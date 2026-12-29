@@ -1,0 +1,18 @@
+# Python / tooling
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.DS_Store
+# bulk downloads (73 MB; recreated by `make fetch`)
+data/raw/_cache/
+# LaTeX build artifacts
+reports/**/*.aux
+reports/**/*.log
+reports/**/*.blg
+reports/**/*.fls
+reports/**/*.fdb_latexmk
+reports/**/*.out
+reports/**/*.toc
+reports/**/*.synctex.gz

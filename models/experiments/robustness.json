@@ -1,0 +1,103 @@
+{
+  "tech": {
+    "median": 1238.0,
+    "mean": 1374.9236507240018,
+    "weighted": 3394.406182404751,
+    "gap_pct": 174.18466739941442,
+    "skew_pct": 11.060068717609205,
+    "weighting_pct": 146.87961259647673,
+    "worker_median": 2871.0,
+    "n50_disclosed": 7.0,
+    "n50_us000": 11.0,
+    "disclosed_share_of_us000": 0.8824980248600538,
+    "top7_share_us000": 0.44648585300236787,
+    "top1_share_us000": 0.089659257477912,
+    "worker_median_gap_pct": 131.90630048465266
+  },
+  "all_n50_us000": null,
+  "occupations": {
+    "n": 255,
+    "median_r": -0.08797424089924251,
+    "sd_r": 0.3189772220235547,
+    "noise_sd": 0.1484798984413388,
+    "sig_pos": 39,
+    "sig_neg": 76,
+    "dev_rank": 8
+  },
+  "error_vs_concentration": {
+    "n_sectors": 19,
+    "rho_gap": 0.4666666666666667,
+    "p_gap": 0.043987700236935844,
+    "rho_cell": -0.708205421402528,
+    "p_cell": 0.0006908800170929869,
+    "rho_gap_cell": -0.41772711349145397,
+    "rho_gap_partial": 0.26631524642597154,
+    "p_gap_partial": 0.2704238042998476
+  },
+  "protocol_repeated": {
+    "Grouped by county": {
+      "mean": -0.383,
+      "std": 2.454,
+      "min": -2.712,
+      "max": 3.514
+    },
+    "Random rows": {
+      "mean": 1.094,
+      "std": 2.397,
+      "min": -1.477,
+      "max": 4.816
+    }
+  },
+  "worker_weighted": {
+    "hgb": {
+      "rmse_cell": 0.2349,
+      "rmse_worker": 0.1538,
+      "rmse_worker_lo": 0.1415,
+      "rmse_worker_hi": 0.1666,
+      "mape_cell": 16.2823,
+      "mape_worker": 10.8583,
+      "mape_worker_lo": 9.8016,
+      "mape_worker_hi": 12.0139
+    },
+    "rf": {
+      "rmse_cell": 0.2455,
+      "rmse_worker": 0.1715,
+      "rmse_worker_lo": 0.1574,
+      "rmse_worker_hi": 0.1888,
+      "mape_cell": 17.2976,
+      "mape_worker": 12.2639,
+      "mape_worker_lo": 11.1881,
+      "mape_worker_hi": 13.7118
+    },
+    "ridge": {
+      "rmse_cell": 0.2567,
+      "rmse_worker": 0.2054,
+      "rmse_worker_lo": 0.1865,
+      "rmse_worker_hi": 0.2251,
+      "mape_cell": 18.1013,
+      "mape_worker": 15.0143,
+      "mape_worker_lo": 13.5106,
+      "mape_worker_hi": 16.7376
+    },
+    "base_sector_state": {
+      "rmse_cell": 0.2818,
+      "rmse_worker": 0.3145,
+      "rmse_worker_lo": 0.2726,
+      "rmse_worker_hi": 0.3491,
+      "mape_cell": 20.7178,
+      "mape_worker": 20.8582,
+      "mape_worker_lo": 18.1973,
+      "mape_worker_hi": 23.3453
+    },
+    "base_sector": {
+      "rmse_cell": 0.3015,
+      "rmse_worker": 0.356,
+      "rmse_worker_lo": 0.3159,
+      "rmse_worker_hi": 0.3896,
+      "mape_cell": 22.3725,
+      "mape_worker": 23.4023,
+      "mape_worker_lo": 20.7964,
+      "mape_worker_hi": 25.7978
+    }
+  }
+}

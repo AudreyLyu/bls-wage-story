@@ -1,0 +1,60 @@
+% Behind the Average: research paper
+% Build: make report     (= python -m blsstory.report, then latexmk -pdf report.tex; latexmk runs BibTeX)
+% Layout: ACM sigconf (KDD style) without ACM boilerplate. Every number comes from ../generated/macros.tex,
+% every table from ../generated/*.tex and every figure from ../figures/paper (python -m blsstory.paperfig).
+\documentclass[sigconf,nonacm]{acmart}
+
+\newcommand{\AppURL}{\url{https://behind-the-average-195621502085.us-central1.run.app}}
+\newcommand{\AppMirrorURL}{\url{https://behind-the-average.onrender.com}}
+\newcommand{\VideoURL}{\url{https://youtu.be/peWPuoM-YkU}}
+\newcommand{\CodeURL}{\url{https://github.com/AudreyLyu/bls-wage-story}}
+
+\usepackage{enumitem,array,tikz,float,placeins}
+\usetikzlibrary{positioning,arrows.meta,fit}
+\usepackage[nameinlink,capitalise]{cleveref}
+\input{../generated/macros.tex}
+\newcommand{\FigDir}{../figures/paper}
+
+% sector identity colors (validated palette, src/blsstory/viz/theme.py)
+\definecolor{tech}{HTML}{257DE0}\definecolor{fin}{HTML}{008A17}\definecolor{mine}{HTML}{EC4647}
+\definecolor{mfg}{HTML}{00B894}\definecolor{hosp}{HTML}{F2A600}\definecolor{ink2}{HTML}{666666}
+\definecolor{accent}{HTML}{6A4CE2}\definecolor{plane}{HTML}{F3F1FD}
+\newcommand{\chip}[1]{\textcolor{#1}{\rule{0.6em}{0.6em}}\,}
+\settopmatter{printfolios=true}
+\setlength{\emergencystretch}{1.5em}
+
+\begin{document}
+\title{Behind the Average}
+\subtitle{One County, One Vote versus One Worker, One Vote in U.S.\ Wage Statistics}
+\author{Audrey Lyu}
+\affiliation{\institution{Wayne State University, Detroit, Michigan}\country{}}
+
+\begin{abstract}
+\input{sections/abstract.tex}
+\end{abstract}
+\keywords{aggregation bias, composition effects, spatial concentration, grouped cross-validation, narrative
+visualization, BLS, QCEW, OEWS}
+
+\begin{teaserfigure}
+\includegraphics[width=\textwidth]{\FigDir/fig1_teaser.pdf}
+\caption{\textbf{Three averages that describe almost no one.} (a) In April 2020 average hourly earnings jumped while
+payroll employment collapsed: the lowest-paid workers left the average. (b) Tech's typical worker earns 2.7$\times$
+what its typical county pays (*all industries includes government). (c) Ranking the 19 private sectors by the typical county or by the typical worker
+reorders them; tech moves from seventh to first.}\label{fig:teaser}
+\end{teaserfigure}
+
+\maketitle
+
+\input{sections/intro.tex}
+\input{sections/related.tex}
+\input{sections/data.tex}
+\input{sections/method.tex}
+\input{sections/results.tex}
+\input{sections/system.tex}
+\input{sections/discussion.tex}
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
+
+\input{sections/appendix.tex}
+\end{document}

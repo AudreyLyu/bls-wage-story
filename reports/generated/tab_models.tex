@@ -1,0 +1,11 @@
+\begin{tabular}{@{}l r r r r r r@{}}
+\toprule
+Model & CV RMSE (log) & Test RMSE & Test MAE/wk & Test $R^2$ & Median APE & Within $\pm$20\% \\
+\midrule
+\textbf{Gradient boosting (HistGB) (selected)} & 0.231 $\pm$ 0.005 & 0.235 & \$187 & 0.78 & 11.5\% & 72\% \\
+Random forest & 0.242 $\pm$ 0.004 & 0.245 & \$198 & 0.76 & 12.5\% & 69\% \\
+Ridge regression & 0.250 $\pm$ 0.004 & 0.257 & \$207 & 0.74 & 12.9\% & 68\% \\
+Baseline: sector $\times$ state median & 0.278 $\pm$ 0.003 & 0.282 & \$233 & 0.68 & 14.8\% & 62\% \\
+Baseline: sector median & 0.299 $\pm$ 0.003 & 0.301 & \$251 & 0.64 & 16.2\% & 59\% \\
+\bottomrule
+\end{tabular}

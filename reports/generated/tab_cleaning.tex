@@ -1,0 +1,16 @@
+\begin{tabular}{@{}l >{\raggedright\arraybackslash}p{2.9cm} >{\raggedright\arraybackslash}p{2.3cm} r r r >{\raggedright\arraybackslash}p{5.3cm}@{}}
+\toprule
+Step & Problem found & Dataset & Rows in & Rows out & Affected & Treatment \\
+\midrule
+S1 & Shutdown gap in the time series & \texttt{timeseries.csv} & 2,592 & 2,592 & 6 & Keep NaN, flag, \texttt{fill\_method=None}, annotate charts \\
+S2 & Mixed units in one value column & \texttt{timeseries.csv} & 2,592 & 144 & 18 & Unit metadata, long$\rightarrow$wide on a complete monthly index, rescale before comparing \\
+S3 & Wrong workbook inside the OEWS metro archive & \texttt{oews\_msa.csv} & 48,828 & 150,176 & 150,176 & Select workbook by name; assert \texttt{area\_type == 4}; keep nonmetro separately \\
+S4 & Leading zeros, non-county rows and territories & \texttt{qcew\_county.csv} & 44,881 & 43,334 & 1,547 & String FIPS; drop \texttt{(000|999)\$} rows and territories; guard non-positive values \\
+S5 & Boundary vintage and county names & \texttt{qcew\_county.csv + Census} & 43,334 & 43,334 & 0 & Join Census 2024 boundaries (Connecticut planning regions) and names \\
+S6 & SOC hierarchy double counting & \texttt{oews\_*.csv} & 151,579 & 141,995 & 9,584 & One \texttt{o\_group} level per table (detailed or major) \\
+S7 & Suppressed, top-coded and pay-basis wages & \texttt{oews\_*.csv} & 141,995 & 141,995 & 3,930 & Flag top-coding and pay basis; draw at ceiling; ratios as lower bounds \\
+S8a & Small-county outliers (QCEW) & \texttt{qcew\_county.csv} & 40,191 & 40,191 & 433 & Flag robust wage outliers and small cells; keep them (they are real places) \\
+S8b & Small-metro noise in location quotients & \texttt{oews\_msa.csv} & 141,164 & 139,801 & 1,363 & Drop territory metros; employment floor + log axis for LQ \\
+S9 & Labels, dates and engineered features & \texttt{all} & 179,992 & 179,992 & 12 & Display names, regex MSA names, numeric months, 12 engineered features \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,41 @@
+\section{Discussion and Limitations}\label{sec:discussion}
+\textbf{What the two votes mean.} Neither estimand is wrong. The typical county answers a question about places (what
+does a job in this sector pay where it exists?), and the typical worker answers a question about people. Once skew is
+separated out (\cref{eq:split}), the gap between them tracks how unequally a sector's payroll is spread over
+space (\cref{sec:results}), and it reorders sectors. Reporting the pair costs nothing and would have flagged, for example,
+that ``tech pays \$3,394 a week'' is pulled up by a handful of large, high-wage counties. The same lesson applies to
+evaluation: scored per worker instead of per county-sector, the model looks twice as useful against group medians.
+
+\textbf{Limitations.} \emph{Composition over time.} Average hourly earnings are themselves composition-sensitive, as
+April 2020 shows; we checked the headline comparison against the fixed-weight Employment Cost Index~\cite{bls2026eci},
+but sector-level real-pay rankings still rest on average hourly earnings, and the median wage growth of matched
+individuals~\cite{atlantafed2026wage} would add a person-level view. A single CPI deflator also ignores that
+inflation differs by income~\cite{jaravel2021inflation}. \emph{Disclosure.} Suppressed QCEW
+cells are missing, so the typical county is the typical \emph{disclosed} county; \cref{eq:rec} attributes the missing
+workers only as a residual, and imputation methods developed for County Business Patterns~\cite{isserman2006million,
+eckert2020imputing} could close part of the gap. \emph{Averages within counties.} A county's weekly wage is itself an
+average, so QCEW cannot show inequality within a county or a firm~\cite{song2019firming}; OEWS percentiles cover this
+only by occupation. \emph{Prices and sorting.} Nominal wages are not deflated by local prices, and high-wage places
+also cost more to live in~\cite{gyourko2013superstar}; part of any clustering premium is worker sorting rather than a
+productivity effect~\cite{combes2008spatial}. \emph{Timing.} QCEW is the 2024 annual average and OEWS refers to May
+2024. \emph{Prediction.} The model is associational and uses one cross-sectional year. The diagnostic analyses reuse
+one set of held-out counties (only the protocol comparison is repeated over outer splits), the grouped-CV estimate
+uses hyper-parameters tuned on the same folds~\cite{varma2006bias}, and the intervals have empirical rather than
+guaranteed coverage; conformalized quantile regression~\cite{romano2019conformalized} would adapt them to cell size,
+the largest remaining source of error, and accumulated local effects~\cite{apley2020visualizing} would read the fitted
+shape without extrapolating across correlated features. \emph{The application} has not been evaluated with users.
+
+\section{Conclusion}\label{sec:conclusion}
+Whenever we looked behind an average, the answer depended on who got the vote. Over time, the national average rose
+when low-paid workers lost their jobs; across places, tech's typical worker earns \TechGap\% more than its typical
+county pays because \TechHalf{} counties pay half of its county-level payroll; within occupations, the clustering premium
+of software developers is the exception rather than the rule; and a model that knows only structure is twice as
+accurate as group medians once every worker gets a vote. Public statistics would be easier to read if each one named
+the unit that gets the vote.
+
+\paragraph{Availability} Application: \AppURL{} (Google Cloud Run; mirror on Render: \AppMirrorURL). Video: \VideoURL. Code, data and notebooks: \CodeURL;
+\cref{sec:repro} lists the commands that rebuild every number.
+
+\paragraph{Acknowledgments} This work began as the final project of DSE 6000, Computing Platforms for Data Science, at
+Wayne State University. The course posed the comparison between a typical county and a typical worker.
+The data are public releases of the U.S. Bureau of Labor Statistics and the U.S. Census Bureau.

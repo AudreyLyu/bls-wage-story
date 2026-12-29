@@ -1,0 +1,15 @@
+\begin{tabular}{@{}l r r r@{}}
+\toprule
+Variant (refit on training counties) & RMSE & $\Delta$ & 95\% CI \\
+\midrule
+Full model (7 features) & 0.2349 & -- & -- \\
+\midrule
+without sector & 0.4106 & +0.1758 & [0.1675, 0.1841] \\
+without state & 0.2472 & +0.0123 & [0.0091, 0.0157] \\
+without workplace size & 0.2380 & +0.0031 & [0.0016, 0.0048] \\
+without sector scale in county & 0.2397 & +0.0048 & [0.0028, 0.0069] \\
+without county size and density & 0.2352 & +0.0004 & [$-$0.0013, 0.0020] \\
+\midrule
+Sector and state only & 0.2812 & +0.0463 & [0.0388, 0.0540] \\
+\bottomrule
+\end{tabular}

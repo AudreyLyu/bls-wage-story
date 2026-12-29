@@ -1,0 +1,44 @@
+\section{Related Work}\label{sec:related}
+\textbf{Averages move when composition moves.} Composition bias in aggregate wages is a classic
+result~\cite{solon1994measuring}, and the 2020 recession made it visible: BLS attributed the April 2020 jump in
+average hourly earnings to job losses among lower-paid workers~\cite{bls2020employment,bls2020real}, and payroll
+microdata show that the rise in average base wages through June 2020 came entirely from workforce
+composition~\cite{cajner2020labor}. Aggregation paradoxes are older still~\cite{simpson1951interpretation,
+robinson1950ecological,bickel1975sex,openshaw1984modifiable}. In labor economics, \citet{song2019firming} attribute
+most of the rise in between-firm earnings dispersion to worker sorting, and \citet{autor2020fall} show that the
+aggregate labor share fell because weight shifted toward superstar firms. We apply the same lens to the statistics
+that BLS publishes, and we measure the size of the effect sector by sector instead of illustrating it with one
+example.
+
+\textbf{The post-pandemic low-wage labor market.} \citet{autor2023unexpected} document an unexpected compression of
+U.S.\ wages after 2020, driven by fast relative wage growth at the bottom and rising job-to-job mobility among young
+non-college workers; quits waves of this kind are typical of fast recoveries~\cite{hobijn2022great}.
+\citet{jaravel2021inflation} shows that inflation rates differ across the income distribution, which qualifies any
+real-wage comparison that uses one deflator. Our time-scale results reproduce the compression with public CES and
+JOLTS series and add the sector view.
+
+\textbf{Where pay is.} Urban workers earn a premium that is partly skill and partly
+place~\cite{glaeser2001cities,combes2008spatial}, and inequality rises with city
+size~\cite{baumsnow2013inequality}. Innovation work concentrates in a few metros~\cite{moretti2012new,
+moretti2021effect,atkinson2019case}, and concentration can be measured against a random-location
+benchmark~\cite{ellison1997geographic}; the location quotient is the standard clustering
+measure~\cite{isserman1977location}. County data are incomplete because of disclosure suppression, which
+motivated bounding and imputation methods for County Business Patterns~\cite{isserman2006million,
+eckert2020imputing}. We do not impute; instead we decompose the gap to official totals into an observed unknown-county
+term and a suppression residual, which shows that records without a county matter as much as suppression.
+
+\textbf{Trustworthy prediction and honest communication.} Our models follow gradient
+boosting~\cite{friedman2001greedy} in its histogram form~\cite{ke2017lightgbm}, random
+forests~\cite{breiman2001random} and ridge regression~\cite{hoerl1970ridge}, implemented in
+scikit-learn~\cite{pedregosa2011scikit}; tree ensembles remain strong on medium-sized tabular
+data~\cite{grinsztajn2022why}. Random cross-validation underestimates error on structured
+data~\cite{roberts2017cross,ploton2020spatial}, tuning on the evaluation folds is optimistic~\cite{varma2006bias},
+and leakage remains common in applied work~\cite{kaufman2012leakage,kapoor2023leakage}. We use permutation
+importance~\cite{breiman2001random,fisher2019all} rather than impurity importance~\cite{strobl2007bias}, and
+cross-validation residual-quantile intervals in the spirit of CV+~\cite{barber2021predictive} and conformal
+prediction~\cite{vovk2005algorithmic,lei2018distribution}. On the communication side, narrative visualization balances author-driven story and
+reader-driven exploration~\cite{segel2010narrative}, design choices frame interpretation~\cite{hullman2011visualization},
+and animated transitions can aid perception~\cite{heer2007animated} even though animation is weaker than static views
+for analysis~\cite{robertson2008effectiveness}. Our application pairs every animation with a static chart and a
+data table for this reason. The project as a whole follows the knowledge-discovery process of selection,
+preprocessing, mining and interpretation~\cite{fayyad1996data}.

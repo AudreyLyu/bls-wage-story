@@ -1,0 +1,882 @@
+%%% -*-BibTeX-*-
+%%% Do NOT edit. File created by BibTeX with style
+%%% ACM-Reference-Format-Journals [18-Jan-2012].
+
+\begin{thebibliography}{60}
+
+%%% ====================================================================
+%%% NOTE TO THE USER: you can override these defaults by providing
+%%% customized versions of any of these macros before the \bibliography
+%%% command.  Each of them MUST provide its own final punctuation,
+%%% except for \shownote{} and \showURL{}.  The latter two
+%%% do not use final punctuation, in order to avoid confusing it with
+%%% the Web address.
+%%%
+%%% To suppress output of a particular field, define its macro to expand
+%%% to an empty string, or better, \unskip, like this:
+%%%
+%%% \newcommand{\showURL}[1]{\unskip}   % LaTeX syntax
+%%%
+%%% \def \showURL #1{\unskip}           % plain TeX syntax
+%%%
+%%% ====================================================================
+
+\ifx \showCODEN    \undefined \def \showCODEN     #1{\unskip}     \fi
+\ifx \showISBNx    \undefined \def \showISBNx     #1{\unskip}     \fi
+\ifx \showISBNxiii \undefined \def \showISBNxiii  #1{\unskip}     \fi
+\ifx \showISSN     \undefined \def \showISSN      #1{\unskip}     \fi
+\ifx \showLCCN     \undefined \def \showLCCN      #1{\unskip}     \fi
+\ifx \shownote     \undefined \def \shownote      #1{#1}          \fi
+\ifx \showarticletitle \undefined \def \showarticletitle #1{#1}   \fi
+\ifx \showURL      \undefined \def \showURL       {\relax}        \fi
+% The following commands are used for tagged output and should be
+% invisible to TeX
+\providecommand\bibfield[2]{#2}
+\providecommand\bibinfo[2]{#2}
+\providecommand\natexlab[1]{#1}
+\providecommand\showeprint[2][]{arXiv:#2}
+
+\bibitem[Apley and Zhu(2020)]%
+        {apley2020visualizing}
+\bibfield{author}{\bibinfo{person}{Daniel~W. Apley} {and}
+  \bibinfo{person}{Jingyu Zhu}.} \bibinfo{year}{2020}\natexlab{}.
+\newblock \showarticletitle{Visualizing the Effects of Predictor Variables in
+  Black Box Supervised Learning Models}.
+\newblock \bibinfo{journal}{\emph{Journal of the Royal Statistical Society
+  Series B: Statistical Methodology}} \bibinfo{volume}{82}, \bibinfo{number}{4}
+  (\bibinfo{year}{2020}), \bibinfo{pages}{1059--1086}.
+\newblock
+\href{https://doi.org/10.1111/rssb.12377}{doi:\nolinkurl{10.1111/rssb.12377}}
+
+
+\bibitem[Atkinson et~al\mbox{.}(2019)]%
+        {atkinson2019case}
+\bibfield{author}{\bibinfo{person}{Robert~D. Atkinson}, \bibinfo{person}{Mark
+  Muro}, {and} \bibinfo{person}{Jacob Whiton}.}
+  \bibinfo{year}{2019}\natexlab{}.
+\newblock \bibinfo{booktitle}{\emph{The Case for Growth Centers: How to Spread
+  Tech Innovation across {America}}}.
+\newblock \bibinfo{type}{Report}. \bibinfo{institution}{Brookings Institution
+  (Brookings Metro) and Information Technology and Innovation Foundation}.
+\newblock
+\urldef\tempurl%
+\url{https://www.brookings.edu/articles/growth-centers-how-to-spread-tech-innovation-across-america/}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Autor et~al\mbox{.}(2020)]%
+        {autor2020fall}
+\bibfield{author}{\bibinfo{person}{David Autor}, \bibinfo{person}{David Dorn},
+  \bibinfo{person}{Lawrence~F. Katz}, \bibinfo{person}{Christina Patterson},
+  {and} \bibinfo{person}{John {Van Reenen}}.} \bibinfo{year}{2020}\natexlab{}.
+\newblock \showarticletitle{The Fall of the Labor Share and the Rise of
+  Superstar Firms}.
+\newblock \bibinfo{journal}{\emph{The Quarterly Journal of Economics}}
+  \bibinfo{volume}{135}, \bibinfo{number}{2} (\bibinfo{year}{2020}),
+  \bibinfo{pages}{645--709}.
+\newblock
+\href{https://doi.org/10.1093/qje/qjaa004}{doi:\nolinkurl{10.1093/qje/qjaa004}}
+
+
+\bibitem[Autor et~al\mbox{.}(2023)]%
+        {autor2023unexpected}
+\bibfield{author}{\bibinfo{person}{David Autor}, \bibinfo{person}{Arindrajit
+  Dube}, {and} \bibinfo{person}{Annie McGrew}.}
+  \bibinfo{year}{2023}\natexlab{}.
+\newblock \bibinfo{booktitle}{\emph{The Unexpected Compression: Competition at
+  Work in the Low Wage Labor Market}}.
+\newblock \bibinfo{type}{NBER Working Paper} 31010.
+  \bibinfo{institution}{National Bureau of Economic Research},
+  \bibinfo{address}{Cambridge, MA}.
+\newblock
+\href{https://doi.org/10.3386/w31010}{doi:\nolinkurl{10.3386/w31010}}
+\newblock
+\shownote{Revised May 2024}.
+
+
+\bibitem[Barber et~al\mbox{.}(2021)]%
+        {barber2021predictive}
+\bibfield{author}{\bibinfo{person}{Rina~Foygel Barber},
+  \bibinfo{person}{Emmanuel~J. Cand{\`e}s}, \bibinfo{person}{Aaditya Ramdas},
+  {and} \bibinfo{person}{Ryan~J. Tibshirani}.} \bibinfo{year}{2021}\natexlab{}.
+\newblock \showarticletitle{Predictive Inference with the Jackknife+}.
+\newblock \bibinfo{journal}{\emph{The Annals of Statistics}}
+  \bibinfo{volume}{49}, \bibinfo{number}{1} (\bibinfo{year}{2021}),
+  \bibinfo{pages}{486--507}.
+\newblock
+\href{https://doi.org/10.1214/20-AOS1965}{doi:\nolinkurl{10.1214/20-AOS1965}}
+
+
+\bibitem[Baum-Snow and Pavan(2013)]%
+        {baumsnow2013inequality}
+\bibfield{author}{\bibinfo{person}{Nathaniel Baum-Snow} {and}
+  \bibinfo{person}{Ronni Pavan}.} \bibinfo{year}{2013}\natexlab{}.
+\newblock \showarticletitle{Inequality and City Size}.
+\newblock \bibinfo{journal}{\emph{The Review of Economics and Statistics}}
+  \bibinfo{volume}{95}, \bibinfo{number}{5} (\bibinfo{year}{2013}),
+  \bibinfo{pages}{1535--1548}.
+\newblock
+\href{https://doi.org/10.1162/rest_a_00328}{doi:\nolinkurl{10.1162/rest_a_00328}}
+
+
+\bibitem[Bickel et~al\mbox{.}(1975)]%
+        {bickel1975sex}
+\bibfield{author}{\bibinfo{person}{P.~J. Bickel}, \bibinfo{person}{E.~A.
+  Hammel}, {and} \bibinfo{person}{J.~W. O'Connell}.}
+  \bibinfo{year}{1975}\natexlab{}.
+\newblock \showarticletitle{Sex Bias in Graduate Admissions: Data from
+  {Berkeley}}.
+\newblock \bibinfo{journal}{\emph{Science}} \bibinfo{volume}{187},
+  \bibinfo{number}{4175} (\bibinfo{year}{1975}), \bibinfo{pages}{398--404}.
+\newblock
+\href{https://doi.org/10.1126/science.187.4175.398}{doi:\nolinkurl{10.1126/science.187.4175.398}}
+
+
+\bibitem[Breiman(2001)]%
+        {breiman2001random}
+\bibfield{author}{\bibinfo{person}{Leo Breiman}.}
+  \bibinfo{year}{2001}\natexlab{}.
+\newblock \showarticletitle{Random Forests}.
+\newblock \bibinfo{journal}{\emph{Machine Learning}} \bibinfo{volume}{45},
+  \bibinfo{number}{1} (\bibinfo{year}{2001}), \bibinfo{pages}{5--32}.
+\newblock
+\href{https://doi.org/10.1023/A:1010933404324}{doi:\nolinkurl{10.1023/A:1010933404324}}
+
+
+\bibitem[Cajner et~al\mbox{.}(2020)]%
+        {cajner2020labor}
+\bibfield{author}{\bibinfo{person}{Tomaz Cajner}, \bibinfo{person}{Leland~D.
+  Crane}, \bibinfo{person}{Ryan~A. Decker}, \bibinfo{person}{John Grigsby},
+  \bibinfo{person}{Adrian Hamins-Puertolas}, \bibinfo{person}{Erik Hurst},
+  \bibinfo{person}{Christopher Kurz}, {and} \bibinfo{person}{Ahu Yildirmaz}.}
+  \bibinfo{year}{2020}\natexlab{}.
+\newblock \showarticletitle{The {US} Labor Market during the Beginning of the
+  Pandemic Recession}.
+\newblock \bibinfo{journal}{\emph{Brookings Papers on Economic Activity}}
+  \bibinfo{volume}{2020}, \bibinfo{number}{2} (\bibinfo{year}{2020}),
+  \bibinfo{pages}{3--33}.
+\newblock
+\href{https://doi.org/10.1353/eca.2020.0005}{doi:\nolinkurl{10.1353/eca.2020.0005}}
+
+
+\bibitem[Combes et~al\mbox{.}(2008)]%
+        {combes2008spatial}
+\bibfield{author}{\bibinfo{person}{Pierre-Philippe Combes},
+  \bibinfo{person}{Gilles Duranton}, {and} \bibinfo{person}{Laurent Gobillon}.}
+  \bibinfo{year}{2008}\natexlab{}.
+\newblock \showarticletitle{Spatial Wage Disparities: Sorting Matters!}
+\newblock \bibinfo{journal}{\emph{Journal of Urban Economics}}
+  \bibinfo{volume}{63}, \bibinfo{number}{2} (\bibinfo{year}{2008}),
+  \bibinfo{pages}{723--742}.
+\newblock
+\href{https://doi.org/10.1016/j.jue.2007.04.004}{doi:\nolinkurl{10.1016/j.jue.2007.04.004}}
+
+
+\bibitem[Eckert et~al\mbox{.}(2020)]%
+        {eckert2020imputing}
+\bibfield{author}{\bibinfo{person}{Fabian Eckert}, \bibinfo{person}{Teresa
+  Fort}, \bibinfo{person}{Peter Schott}, {and} \bibinfo{person}{Natalie Yang}.}
+  \bibinfo{year}{2020}\natexlab{}.
+\newblock \bibinfo{booktitle}{\emph{Imputing Missing Values in the {US Census
+  Bureau's County Business Patterns}}}.
+\newblock \bibinfo{type}{NBER Working Paper} 26632.
+  \bibinfo{institution}{National Bureau of Economic Research},
+  \bibinfo{address}{Cambridge, MA}.
+\newblock
+\href{https://doi.org/10.3386/w26632}{doi:\nolinkurl{10.3386/w26632}}
+
+
+\bibitem[Ellison and Glaeser(1997)]%
+        {ellison1997geographic}
+\bibfield{author}{\bibinfo{person}{Glenn Ellison} {and}
+  \bibinfo{person}{Edward~L. Glaeser}.} \bibinfo{year}{1997}\natexlab{}.
+\newblock \showarticletitle{Geographic Concentration in {U.S.} Manufacturing
+  Industries: A Dartboard Approach}.
+\newblock \bibinfo{journal}{\emph{Journal of Political Economy}}
+  \bibinfo{volume}{105}, \bibinfo{number}{5} (\bibinfo{year}{1997}),
+  \bibinfo{pages}{889--927}.
+\newblock
+\href{https://doi.org/10.1086/262098}{doi:\nolinkurl{10.1086/262098}}
+
+
+\bibitem[Fayyad et~al\mbox{.}(1996)]%
+        {fayyad1996data}
+\bibfield{author}{\bibinfo{person}{Usama Fayyad}, \bibinfo{person}{Gregory
+  Piatetsky-Shapiro}, {and} \bibinfo{person}{Padhraic Smyth}.}
+  \bibinfo{year}{1996}\natexlab{}.
+\newblock \showarticletitle{From Data Mining to Knowledge Discovery in
+  Databases}.
+\newblock \bibinfo{journal}{\emph{AI Magazine}} \bibinfo{volume}{17},
+  \bibinfo{number}{3} (\bibinfo{year}{1996}), \bibinfo{pages}{37--54}.
+\newblock
+\href{https://doi.org/10.1609/aimag.v17i3.1230}{doi:\nolinkurl{10.1609/aimag.v17i3.1230}}
+
+
+\bibitem[{Federal Reserve Bank of Atlanta}(2026)]%
+        {atlantafed2026wage}
+\bibfield{author}{\bibinfo{person}{{Federal Reserve Bank of Atlanta}}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{Wage Growth Tracker}.
+\newblock
+\urldef\tempurl%
+\url{https://www.atlantafed.org/chcs/wage-growth-tracker}
+\showURL{%
+\tempurl}
+\newblock
+\shownote{Median 12-month wage growth of individuals matched in the Current
+  Population Survey. Accessed 2026-11-25}.
+
+
+\bibitem[Field and Welsh(2007)]%
+        {field2007bootstrapping}
+\bibfield{author}{\bibinfo{person}{C.~A. Field} {and} \bibinfo{person}{A.~H.
+  Welsh}.} \bibinfo{year}{2007}\natexlab{}.
+\newblock \showarticletitle{Bootstrapping Clustered Data}.
+\newblock \bibinfo{journal}{\emph{Journal of the Royal Statistical Society:
+  Series B (Statistical Methodology)}} \bibinfo{volume}{69},
+  \bibinfo{number}{3} (\bibinfo{year}{2007}), \bibinfo{pages}{369--390}.
+\newblock
+\href{https://doi.org/10.1111/j.1467-9868.2007.00593.x}{doi:\nolinkurl{10.1111/j.1467-9868.2007.00593.x}}
+
+
+\bibitem[Fisher et~al\mbox{.}(2019)]%
+        {fisher2019all}
+\bibfield{author}{\bibinfo{person}{Aaron Fisher}, \bibinfo{person}{Cynthia
+  Rudin}, {and} \bibinfo{person}{Francesca Dominici}.}
+  \bibinfo{year}{2019}\natexlab{}.
+\newblock \showarticletitle{All Models Are Wrong, but Many Are Useful: Learning
+  a Variable's Importance by Studying an Entire Class of Prediction Models
+  Simultaneously}.
+\newblock \bibinfo{journal}{\emph{Journal of Machine Learning Research}}
+  \bibinfo{volume}{20}, \bibinfo{number}{177} (\bibinfo{year}{2019}),
+  \bibinfo{pages}{1--81}.
+\newblock
+\urldef\tempurl%
+\url{https://www.jmlr.org/papers/v20/18-760.html}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Friedman(2001)]%
+        {friedman2001greedy}
+\bibfield{author}{\bibinfo{person}{Jerome~H. Friedman}.}
+  \bibinfo{year}{2001}\natexlab{}.
+\newblock \showarticletitle{Greedy Function Approximation: A Gradient Boosting
+  Machine}.
+\newblock \bibinfo{journal}{\emph{The Annals of Statistics}}
+  \bibinfo{volume}{29}, \bibinfo{number}{5} (\bibinfo{year}{2001}),
+  \bibinfo{pages}{1189--1232}.
+\newblock
+\href{https://doi.org/10.1214/aos/1013203451}{doi:\nolinkurl{10.1214/aos/1013203451}}
+
+
+\bibitem[Glaeser and Mar{\'e}(2001)]%
+        {glaeser2001cities}
+\bibfield{author}{\bibinfo{person}{Edward~L. Glaeser} {and}
+  \bibinfo{person}{David~C. Mar{\'e}}.} \bibinfo{year}{2001}\natexlab{}.
+\newblock \showarticletitle{Cities and Skills}.
+\newblock \bibinfo{journal}{\emph{Journal of Labor Economics}}
+  \bibinfo{volume}{19}, \bibinfo{number}{2} (\bibinfo{year}{2001}),
+  \bibinfo{pages}{316--342}.
+\newblock
+\href{https://doi.org/10.1086/319563}{doi:\nolinkurl{10.1086/319563}}
+
+
+\bibitem[Grinsztajn et~al\mbox{.}(2022)]%
+        {grinsztajn2022why}
+\bibfield{author}{\bibinfo{person}{Leo Grinsztajn}, \bibinfo{person}{Edouard
+  Oyallon}, {and} \bibinfo{person}{Ga{\"e}l Varoquaux}.}
+  \bibinfo{year}{2022}\natexlab{}.
+\newblock \showarticletitle{Why Do Tree-Based Models Still Outperform Deep
+  Learning on Typical Tabular Data?}. In \bibinfo{booktitle}{\emph{Advances in
+  Neural Information Processing Systems (Datasets and Benchmarks Track)}},
+  Vol.~\bibinfo{volume}{35}. \bibinfo{publisher}{Curran Associates, Inc.},
+  \bibinfo{address}{Red Hook, NY, USA}, \bibinfo{pages}{507--520}.
+\newblock
+\href{https://doi.org/10.52202/068431-0037}{doi:\nolinkurl{10.52202/068431-0037}}
+
+
+\bibitem[Gyourko et~al\mbox{.}(2013)]%
+        {gyourko2013superstar}
+\bibfield{author}{\bibinfo{person}{Joseph Gyourko},
+  \bibinfo{person}{Christopher Mayer}, {and} \bibinfo{person}{Todd Sinai}.}
+  \bibinfo{year}{2013}\natexlab{}.
+\newblock \showarticletitle{Superstar Cities}.
+\newblock \bibinfo{journal}{\emph{American Economic Journal: Economic Policy}}
+  \bibinfo{volume}{5}, \bibinfo{number}{4} (\bibinfo{year}{2013}),
+  \bibinfo{pages}{167--199}.
+\newblock
+\href{https://doi.org/10.1257/pol.5.4.167}{doi:\nolinkurl{10.1257/pol.5.4.167}}
+
+
+\bibitem[Harrower and Brewer(2003)]%
+        {harrower2003colorbrewer}
+\bibfield{author}{\bibinfo{person}{Mark Harrower} {and}
+  \bibinfo{person}{Cynthia~A. Brewer}.} \bibinfo{year}{2003}\natexlab{}.
+\newblock \showarticletitle{{ColorBrewer.org}: An Online Tool for Selecting
+  Colour Schemes for Maps}.
+\newblock \bibinfo{journal}{\emph{The Cartographic Journal}}
+  \bibinfo{volume}{40}, \bibinfo{number}{1} (\bibinfo{year}{2003}),
+  \bibinfo{pages}{27--37}.
+\newblock
+\href{https://doi.org/10.1179/000870403235002042}{doi:\nolinkurl{10.1179/000870403235002042}}
+
+
+\bibitem[Hastie et~al\mbox{.}(2009)]%
+        {hastie2009elements}
+\bibfield{author}{\bibinfo{person}{Trevor Hastie}, \bibinfo{person}{Robert
+  Tibshirani}, {and} \bibinfo{person}{Jerome Friedman}.}
+  \bibinfo{year}{2009}\natexlab{}.
+\newblock \bibinfo{booktitle}{\emph{The Elements of Statistical Learning: Data
+  Mining, Inference, and Prediction} (\bibinfo{edition}{second} ed.)}.
+\newblock \bibinfo{publisher}{Springer}, \bibinfo{address}{New York}.
+\newblock
+\href{https://doi.org/10.1007/978-0-387-84858-7}{doi:\nolinkurl{10.1007/978-0-387-84858-7}}
+
+
+\bibitem[Heer and Robertson(2007)]%
+        {heer2007animated}
+\bibfield{author}{\bibinfo{person}{Jeffrey Heer} {and} \bibinfo{person}{George
+  Robertson}.} \bibinfo{year}{2007}\natexlab{}.
+\newblock \showarticletitle{Animated Transitions in Statistical Data Graphics}.
+\newblock \bibinfo{journal}{\emph{IEEE Transactions on Visualization and
+  Computer Graphics}} \bibinfo{volume}{13}, \bibinfo{number}{6}
+  (\bibinfo{year}{2007}), \bibinfo{pages}{1240--1247}.
+\newblock
+\href{https://doi.org/10.1109/TVCG.2007.70539}{doi:\nolinkurl{10.1109/TVCG.2007.70539}}
+
+
+\bibitem[Hobijn(2022)]%
+        {hobijn2022great}
+\bibfield{author}{\bibinfo{person}{Bart Hobijn}.}
+  \bibinfo{year}{2022}\natexlab{}.
+\newblock \bibinfo{booktitle}{\emph{``{G}reat {R}esignations'' Are Common
+  During Fast Recoveries}}.
+\newblock \bibinfo{type}{FRBSF Economic Letter} 2022-08.
+  \bibinfo{institution}{Federal Reserve Bank of San Francisco}.
+\newblock
+\urldef\tempurl%
+\url{https://www.frbsf.org/research-and-insights/publications/economic-letter/2022/04/great-resignations-are-common-during-fast-recoveries/}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Hoerl and Kennard(1970)]%
+        {hoerl1970ridge}
+\bibfield{author}{\bibinfo{person}{Arthur~E. Hoerl} {and}
+  \bibinfo{person}{Robert~W. Kennard}.} \bibinfo{year}{1970}\natexlab{}.
+\newblock \showarticletitle{Ridge Regression: Biased Estimation for
+  Nonorthogonal Problems}.
+\newblock \bibinfo{journal}{\emph{Technometrics}} \bibinfo{volume}{12},
+  \bibinfo{number}{1} (\bibinfo{year}{1970}), \bibinfo{pages}{55--67}.
+\newblock
+\href{https://doi.org/10.1080/00401706.1970.10488634}{doi:\nolinkurl{10.1080/00401706.1970.10488634}}
+
+
+\bibitem[Hullman and Diakopoulos(2011)]%
+        {hullman2011visualization}
+\bibfield{author}{\bibinfo{person}{Jessica Hullman} {and}
+  \bibinfo{person}{Nicholas Diakopoulos}.} \bibinfo{year}{2011}\natexlab{}.
+\newblock \showarticletitle{Visualization Rhetoric: Framing Effects in
+  Narrative Visualization}.
+\newblock \bibinfo{journal}{\emph{IEEE Transactions on Visualization and
+  Computer Graphics}} \bibinfo{volume}{17}, \bibinfo{number}{12}
+  (\bibinfo{year}{2011}), \bibinfo{pages}{2231--2240}.
+\newblock
+\href{https://doi.org/10.1109/TVCG.2011.255}{doi:\nolinkurl{10.1109/TVCG.2011.255}}
+
+
+\bibitem[Isserman(1977)]%
+        {isserman1977location}
+\bibfield{author}{\bibinfo{person}{Andrew~M. Isserman}.}
+  \bibinfo{year}{1977}\natexlab{}.
+\newblock \showarticletitle{The Location Quotient Approach to Estimating
+  Regional Economic Impacts}.
+\newblock \bibinfo{journal}{\emph{Journal of the American Institute of
+  Planners}} \bibinfo{volume}{43}, \bibinfo{number}{1} (\bibinfo{year}{1977}),
+  \bibinfo{pages}{33--41}.
+\newblock
+\href{https://doi.org/10.1080/01944367708977758}{doi:\nolinkurl{10.1080/01944367708977758}}
+
+
+\bibitem[Isserman and Westervelt(2006)]%
+        {isserman2006million}
+\bibfield{author}{\bibinfo{person}{Andrew~M. Isserman} {and}
+  \bibinfo{person}{James Westervelt}.} \bibinfo{year}{2006}\natexlab{}.
+\newblock \showarticletitle{1.5 Million Missing Numbers: Overcoming Employment
+  Suppression in {County Business Patterns} Data}.
+\newblock \bibinfo{journal}{\emph{International Regional Science Review}}
+  \bibinfo{volume}{29}, \bibinfo{number}{3} (\bibinfo{year}{2006}),
+  \bibinfo{pages}{311--335}.
+\newblock
+\href{https://doi.org/10.1177/0160017606290359}{doi:\nolinkurl{10.1177/0160017606290359}}
+
+
+\bibitem[Jaravel(2021)]%
+        {jaravel2021inflation}
+\bibfield{author}{\bibinfo{person}{Xavier Jaravel}.}
+  \bibinfo{year}{2021}\natexlab{}.
+\newblock \showarticletitle{Inflation Inequality: Measurement, Causes, and
+  Policy Implications}.
+\newblock \bibinfo{journal}{\emph{Annual Review of Economics}}
+  \bibinfo{volume}{13}, \bibinfo{number}{1} (\bibinfo{year}{2021}),
+  \bibinfo{pages}{599--629}.
+\newblock
+\href{https://doi.org/10.1146/annurev-economics-091520-082042}{doi:\nolinkurl{10.1146/annurev-economics-091520-082042}}
+
+
+\bibitem[Kapoor and Narayanan(2023)]%
+        {kapoor2023leakage}
+\bibfield{author}{\bibinfo{person}{Sayash Kapoor} {and} \bibinfo{person}{Arvind
+  Narayanan}.} \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{Leakage and the Reproducibility Crisis in
+  Machine-Learning-Based Science}.
+\newblock \bibinfo{journal}{\emph{Patterns}} \bibinfo{volume}{4},
+  \bibinfo{number}{9} (\bibinfo{year}{2023}), \bibinfo{pages}{100804}.
+\newblock
+\href{https://doi.org/10.1016/j.patter.2023.100804}{doi:\nolinkurl{10.1016/j.patter.2023.100804}}
+
+
+\bibitem[Kaufman et~al\mbox{.}(2012)]%
+        {kaufman2012leakage}
+\bibfield{author}{\bibinfo{person}{Shachar Kaufman}, \bibinfo{person}{Saharon
+  Rosset}, \bibinfo{person}{Claudia Perlich}, {and} \bibinfo{person}{Ori
+  Stitelman}.} \bibinfo{year}{2012}\natexlab{}.
+\newblock \showarticletitle{Leakage in Data Mining: Formulation, Detection, and
+  Avoidance}.
+\newblock \bibinfo{journal}{\emph{ACM Transactions on Knowledge Discovery from
+  Data}} \bibinfo{volume}{6}, \bibinfo{number}{4} (\bibinfo{year}{2012}),
+  \bibinfo{pages}{1--21}.
+\newblock
+\href{https://doi.org/10.1145/2382577.2382579}{doi:\nolinkurl{10.1145/2382577.2382579}}
+
+
+\bibitem[Ke et~al\mbox{.}(2017)]%
+        {ke2017lightgbm}
+\bibfield{author}{\bibinfo{person}{Guolin Ke}, \bibinfo{person}{Qi Meng},
+  \bibinfo{person}{Thomas Finley}, \bibinfo{person}{Taifeng Wang},
+  \bibinfo{person}{Wei Chen}, \bibinfo{person}{Weidong Ma},
+  \bibinfo{person}{Qiwei Ye}, {and} \bibinfo{person}{Tie-Yan Liu}.}
+  \bibinfo{year}{2017}\natexlab{}.
+\newblock \showarticletitle{{LightGBM}: A Highly Efficient Gradient Boosting
+  Decision Tree}. In \bibinfo{booktitle}{\emph{Advances in Neural Information
+  Processing Systems}}, Vol.~\bibinfo{volume}{30}. \bibinfo{publisher}{Curran
+  Associates, Inc.}, \bibinfo{address}{Red Hook, NY, USA}.
+\newblock
+\urldef\tempurl%
+\url{https://proceedings.neurips.cc/paper/2017/hash/6449f44a102fde848669bdd9eb6b76fa-Abstract.html}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Lei et~al\mbox{.}(2018)]%
+        {lei2018distribution}
+\bibfield{author}{\bibinfo{person}{Jing Lei}, \bibinfo{person}{Max G'Sell},
+  \bibinfo{person}{Alessandro Rinaldo}, \bibinfo{person}{Ryan~J. Tibshirani},
+  {and} \bibinfo{person}{Larry Wasserman}.} \bibinfo{year}{2018}\natexlab{}.
+\newblock \showarticletitle{Distribution-Free Predictive Inference for
+  Regression}.
+\newblock \bibinfo{journal}{\emph{J. Amer. Statist. Assoc.}}
+  \bibinfo{volume}{113}, \bibinfo{number}{523} (\bibinfo{year}{2018}),
+  \bibinfo{pages}{1094--1111}.
+\newblock
+\href{https://doi.org/10.1080/01621459.2017.1307116}{doi:\nolinkurl{10.1080/01621459.2017.1307116}}
+
+
+\bibitem[Moretti(2012)]%
+        {moretti2012new}
+\bibfield{author}{\bibinfo{person}{Enrico Moretti}.}
+  \bibinfo{year}{2012}\natexlab{}.
+\newblock \bibinfo{booktitle}{\emph{The New Geography of Jobs}}.
+\newblock \bibinfo{publisher}{Houghton Mifflin Harcourt},
+  \bibinfo{address}{Boston}.
+\newblock
+\showISBNx{9780547750118}
+
+
+\bibitem[Moretti(2021)]%
+        {moretti2021effect}
+\bibfield{author}{\bibinfo{person}{Enrico Moretti}.}
+  \bibinfo{year}{2021}\natexlab{}.
+\newblock \showarticletitle{The Effect of High-Tech Clusters on the
+  Productivity of Top Inventors}.
+\newblock \bibinfo{journal}{\emph{American Economic Review}}
+  \bibinfo{volume}{111}, \bibinfo{number}{10} (\bibinfo{year}{2021}),
+  \bibinfo{pages}{3328--3375}.
+\newblock
+\href{https://doi.org/10.1257/aer.20191277}{doi:\nolinkurl{10.1257/aer.20191277}}
+
+
+\bibitem[Okabe and Ito(2008)]%
+        {okabe2008color}
+\bibfield{author}{\bibinfo{person}{Masataka Okabe} {and} \bibinfo{person}{Kei
+  Ito}.} \bibinfo{year}{2008}\natexlab{}.
+\newblock \bibinfo{title}{Color Universal Design ({CUD}): How to Make Figures
+  and Presentations That Are Friendly to Colorblind People}.
+\newblock \bibinfo{howpublished}{J*Fly web page}.
+\newblock
+\urldef\tempurl%
+\url{https://jfly.uni-koeln.de/color/}
+\showURL{%
+\tempurl}
+\newblock
+\shownote{First posted November 2002; modified September 2008. Accessed
+  2026-11-25}.
+
+
+\bibitem[Openshaw(1984)]%
+        {openshaw1984modifiable}
+\bibfield{author}{\bibinfo{person}{Stan Openshaw}.}
+  \bibinfo{year}{1984}\natexlab{}.
+\newblock \bibinfo{booktitle}{\emph{The Modifiable Areal Unit Problem}}.
+\newblock Number~38 in \bibinfo{series}{Concepts and Techniques in Modern
+  Geography}. \bibinfo{publisher}{Geo Books}, \bibinfo{address}{Norwich}.
+\newblock
+
+
+\bibitem[Pedregosa et~al\mbox{.}(2011)]%
+        {pedregosa2011scikit}
+\bibfield{author}{\bibinfo{person}{Fabian Pedregosa}, \bibinfo{person}{Ga{\"e}l
+  Varoquaux}, \bibinfo{person}{Alexandre Gramfort}, \bibinfo{person}{Vincent
+  Michel}, \bibinfo{person}{Bertrand Thirion}, \bibinfo{person}{Olivier
+  Grisel}, \bibinfo{person}{Mathieu Blondel}, \bibinfo{person}{Peter
+  Prettenhofer}, \bibinfo{person}{Ron Weiss}, \bibinfo{person}{Vincent
+  Dubourg}, \bibinfo{person}{Jake Vanderplas}, \bibinfo{person}{Alexandre
+  Passos}, \bibinfo{person}{David Cournapeau}, \bibinfo{person}{Matthieu
+  Brucher}, \bibinfo{person}{Matthieu Perrot}, {and}
+  \bibinfo{person}{{\'E}douard Duchesnay}.} \bibinfo{year}{2011}\natexlab{}.
+\newblock \showarticletitle{{Scikit-learn}: Machine Learning in {Python}}.
+\newblock \bibinfo{journal}{\emph{Journal of Machine Learning Research}}
+  \bibinfo{volume}{12}, \bibinfo{number}{85} (\bibinfo{year}{2011}),
+  \bibinfo{pages}{2825--2830}.
+\newblock
+\urldef\tempurl%
+\url{https://www.jmlr.org/papers/v12/pedregosa11a.html}
+\showURL{%
+\tempurl}
+
+
+\bibitem[{Plotly}(2024)]%
+        {plotly2024dash}
+\bibfield{author}{\bibinfo{person}{{Plotly}}.} \bibinfo{year}{2024}\natexlab{}.
+\newblock \bibinfo{title}{{Dash}: A Data and Analytics Web App Framework for
+  {Python}}.
+\newblock \bibinfo{howpublished}{Software, Zenodo concept record (all
+  releases)}.
+\newblock
+\href{https://doi.org/10.5281/zenodo.14182629}{doi:\nolinkurl{10.5281/zenodo.14182629}}
+\newblock
+\shownote{Version 4.5.1 used in this project. Accessed 2026-11-25}.
+
+
+\bibitem[{Plotly Technologies Inc.}(2015)]%
+        {plotly2015collaborative}
+\bibfield{author}{\bibinfo{person}{{Plotly Technologies Inc.}}}
+  \bibinfo{year}{2015}\natexlab{}.
+\newblock \bibinfo{title}{Collaborative Data Science}.
+\newblock \bibinfo{howpublished}{Plotly Technologies Inc., Montr{\'e}al, QC}.
+\newblock
+\urldef\tempurl%
+\url{https://plot.ly}
+\showURL{%
+\tempurl}
+\newblock
+\shownote{Citation form recommended on Plotly's legacy help page
+  (help.plot.ly/citations). Accessed 2026-11-25}.
+
+
+\bibitem[Ploton et~al\mbox{.}(2020)]%
+        {ploton2020spatial}
+\bibfield{author}{\bibinfo{person}{Pierre Ploton},
+  \bibinfo{person}{Fr{\'e}d{\'e}ric Mortier}, \bibinfo{person}{Maxime
+  R{\'e}jou-M{\'e}chain}, \bibinfo{person}{Nicolas Barbier},
+  \bibinfo{person}{Nicolas Picard}, \bibinfo{person}{Vivien Rossi},
+  \bibinfo{person}{Carsten Dormann}, \bibinfo{person}{Guillaume Cornu},
+  \bibinfo{person}{Ga{\"e}lle Viennois}, \bibinfo{person}{Nicolas Bayol},
+  \bibinfo{person}{Alexei Lyapustin}, \bibinfo{person}{Sylvie Gourlet-Fleury},
+  {and} \bibinfo{person}{Rapha{\"e}l P{\'e}lissier}.}
+  \bibinfo{year}{2020}\natexlab{}.
+\newblock \showarticletitle{Spatial Validation Reveals Poor Predictive
+  Performance of Large-Scale Ecological Mapping Models}.
+\newblock \bibinfo{journal}{\emph{Nature Communications}}  \bibinfo{volume}{11}
+  (\bibinfo{year}{2020}), \bibinfo{pages}{4540}.
+\newblock
+\href{https://doi.org/10.1038/s41467-020-18321-y}{doi:\nolinkurl{10.1038/s41467-020-18321-y}}
+
+
+\bibitem[Roberts et~al\mbox{.}(2017)]%
+        {roberts2017cross}
+\bibfield{author}{\bibinfo{person}{David~R. Roberts}, \bibinfo{person}{Volker
+  Bahn}, \bibinfo{person}{Simone Ciuti}, \bibinfo{person}{Mark~S. Boyce},
+  \bibinfo{person}{Jane Elith}, \bibinfo{person}{Gurutzeta Guillera-Arroita},
+  \bibinfo{person}{Severin Hauenstein}, \bibinfo{person}{Jos{\'e}~J.
+  Lahoz-Monfort}, \bibinfo{person}{Boris Schr{\"o}der},
+  \bibinfo{person}{Wilfried Thuiller}, \bibinfo{person}{David~I. Warton},
+  \bibinfo{person}{Brendan~A. Wintle}, \bibinfo{person}{Florian Hartig}, {and}
+  \bibinfo{person}{Carsten~F. Dormann}.} \bibinfo{year}{2017}\natexlab{}.
+\newblock \showarticletitle{Cross-Validation Strategies for Data with Temporal,
+  Spatial, Hierarchical, or Phylogenetic Structure}.
+\newblock \bibinfo{journal}{\emph{Ecography}} \bibinfo{volume}{40},
+  \bibinfo{number}{8} (\bibinfo{year}{2017}), \bibinfo{pages}{913--929}.
+\newblock
+\href{https://doi.org/10.1111/ecog.02881}{doi:\nolinkurl{10.1111/ecog.02881}}
+
+
+\bibitem[Robertson et~al\mbox{.}(2008)]%
+        {robertson2008effectiveness}
+\bibfield{author}{\bibinfo{person}{George Robertson}, \bibinfo{person}{Roland
+  Fernandez}, \bibinfo{person}{Danyel Fisher}, \bibinfo{person}{Bongshin Lee},
+  {and} \bibinfo{person}{John Stasko}.} \bibinfo{year}{2008}\natexlab{}.
+\newblock \showarticletitle{Effectiveness of Animation in Trend Visualization}.
+\newblock \bibinfo{journal}{\emph{IEEE Transactions on Visualization and
+  Computer Graphics}} \bibinfo{volume}{14}, \bibinfo{number}{6}
+  (\bibinfo{year}{2008}), \bibinfo{pages}{1325--1332}.
+\newblock
+\href{https://doi.org/10.1109/TVCG.2008.125}{doi:\nolinkurl{10.1109/TVCG.2008.125}}
+
+
+\bibitem[Robinson(1950)]%
+        {robinson1950ecological}
+\bibfield{author}{\bibinfo{person}{W.~S. Robinson}.}
+  \bibinfo{year}{1950}\natexlab{}.
+\newblock \showarticletitle{Ecological Correlations and the Behavior of
+  Individuals}.
+\newblock \bibinfo{journal}{\emph{American Sociological Review}}
+  \bibinfo{volume}{15}, \bibinfo{number}{3} (\bibinfo{year}{1950}),
+  \bibinfo{pages}{351--357}.
+\newblock
+\href{https://doi.org/10.2307/2087176}{doi:\nolinkurl{10.2307/2087176}}
+
+
+\bibitem[Romano et~al\mbox{.}(2019)]%
+        {romano2019conformalized}
+\bibfield{author}{\bibinfo{person}{Yaniv Romano}, \bibinfo{person}{Evan
+  Patterson}, {and} \bibinfo{person}{Emmanuel Cand{\`e}s}.}
+  \bibinfo{year}{2019}\natexlab{}.
+\newblock \showarticletitle{Conformalized Quantile Regression}. In
+  \bibinfo{booktitle}{\emph{Advances in Neural Information Processing
+  Systems}}, Vol.~\bibinfo{volume}{32}. \bibinfo{publisher}{Curran Associates,
+  Inc.}, \bibinfo{address}{Red Hook, NY, USA}.
+\newblock
+\urldef\tempurl%
+\url{https://proceedings.neurips.cc/paper/2019/hash/5103c3584b063c431bd1268e9b5e76fb-Abstract.html}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Segel and Heer(2010)]%
+        {segel2010narrative}
+\bibfield{author}{\bibinfo{person}{Edward Segel} {and} \bibinfo{person}{Jeffrey
+  Heer}.} \bibinfo{year}{2010}\natexlab{}.
+\newblock \showarticletitle{Narrative Visualization: Telling Stories with
+  Data}.
+\newblock \bibinfo{journal}{\emph{IEEE Transactions on Visualization and
+  Computer Graphics}} \bibinfo{volume}{16}, \bibinfo{number}{6}
+  (\bibinfo{year}{2010}), \bibinfo{pages}{1139--1148}.
+\newblock
+\href{https://doi.org/10.1109/TVCG.2010.179}{doi:\nolinkurl{10.1109/TVCG.2010.179}}
+
+
+\bibitem[Simpson(1951)]%
+        {simpson1951interpretation}
+\bibfield{author}{\bibinfo{person}{E.~H. Simpson}.}
+  \bibinfo{year}{1951}\natexlab{}.
+\newblock \showarticletitle{The Interpretation of Interaction in Contingency
+  Tables}.
+\newblock \bibinfo{journal}{\emph{Journal of the Royal Statistical Society:
+  Series B (Methodological)}} \bibinfo{volume}{13}, \bibinfo{number}{2}
+  (\bibinfo{year}{1951}), \bibinfo{pages}{238--241}.
+\newblock
+\href{https://doi.org/10.1111/j.2517-6161.1951.tb00088.x}{doi:\nolinkurl{10.1111/j.2517-6161.1951.tb00088.x}}
+
+
+\bibitem[Solon et~al\mbox{.}(1994)]%
+        {solon1994measuring}
+\bibfield{author}{\bibinfo{person}{Gary Solon}, \bibinfo{person}{Robert
+  Barsky}, {and} \bibinfo{person}{Jonathan~A. Parker}.}
+  \bibinfo{year}{1994}\natexlab{}.
+\newblock \showarticletitle{Measuring the Cyclicality of Real Wages: How
+  Important Is Composition Bias?}
+\newblock \bibinfo{journal}{\emph{The Quarterly Journal of Economics}}
+  \bibinfo{volume}{109}, \bibinfo{number}{1} (\bibinfo{date}{Feb.}
+  \bibinfo{year}{1994}), \bibinfo{pages}{1--25}.
+\newblock
+\href{https://doi.org/10.2307/2118426}{doi:\nolinkurl{10.2307/2118426}}
+
+
+\bibitem[Song et~al\mbox{.}(2019)]%
+        {song2019firming}
+\bibfield{author}{\bibinfo{person}{Jae Song}, \bibinfo{person}{David~J. Price},
+  \bibinfo{person}{Fatih Guvenen}, \bibinfo{person}{Nicholas Bloom}, {and}
+  \bibinfo{person}{Till von Wachter}.} \bibinfo{year}{2019}\natexlab{}.
+\newblock \showarticletitle{Firming Up Inequality}.
+\newblock \bibinfo{journal}{\emph{The Quarterly Journal of Economics}}
+  \bibinfo{volume}{134}, \bibinfo{number}{1} (\bibinfo{year}{2019}),
+  \bibinfo{pages}{1--50}.
+\newblock
+\href{https://doi.org/10.1093/qje/qjy025}{doi:\nolinkurl{10.1093/qje/qjy025}}
+
+
+\bibitem[Strobl et~al\mbox{.}(2007)]%
+        {strobl2007bias}
+\bibfield{author}{\bibinfo{person}{Carolin Strobl}, \bibinfo{person}{Anne-Laure
+  Boulesteix}, \bibinfo{person}{Achim Zeileis}, {and} \bibinfo{person}{Torsten
+  Hothorn}.} \bibinfo{year}{2007}\natexlab{}.
+\newblock \showarticletitle{Bias in Random Forest Variable Importance Measures:
+  Illustrations, Sources and a Solution}.
+\newblock \bibinfo{journal}{\emph{BMC Bioinformatics}}  \bibinfo{volume}{8}
+  (\bibinfo{year}{2007}), \bibinfo{pages}{25}.
+\newblock
+\href{https://doi.org/10.1186/1471-2105-8-25}{doi:\nolinkurl{10.1186/1471-2105-8-25}}
+
+
+\bibitem[{U.S. Bureau of Labor Statistics}(2020a)]%
+        {bls2020employment}
+\bibfield{author}{\bibinfo{person}{{U.S. Bureau of Labor Statistics}}.}
+  \bibinfo{year}{2020}\natexlab{a}.
+\newblock \bibinfo{title}{The Employment Situation --- {April} 2020}.
+\newblock \bibinfo{howpublished}{News release USDL-20-0815}.
+\newblock
+\urldef\tempurl%
+\url{https://www.bls.gov/news.release/archives/empsit_05082020.htm}
+\showURL{%
+\tempurl}
+\newblock
+\shownote{Released May 8, 2020. Accessed 2026-11-25}.
+
+
+\bibitem[{U.S. Bureau of Labor Statistics}(2020b)]%
+        {bls2020real}
+\bibfield{author}{\bibinfo{person}{{U.S. Bureau of Labor Statistics}}.}
+  \bibinfo{year}{2020}\natexlab{b}.
+\newblock \bibinfo{title}{Real Hourly Earnings up 7.5 Percent for Year Ending
+  {April} 2020, Reflecting Loss of Lower-Paying Jobs}.
+\newblock \bibinfo{howpublished}{The Economics Daily}.
+\newblock
+\urldef\tempurl%
+\url{https://www.bls.gov/opub/ted/2020/real-hourly-earnings-up-7-point-5-percent-for-year-ending-april-2020-reflecting-loss-of-lower-paying-jobs.htm}
+\showURL{%
+\tempurl}
+\newblock
+\shownote{Published May 18, 2020. Accessed 2026-11-25}.
+
+
+\bibitem[{U.S. Bureau of Labor Statistics}(2025a)]%
+        {bls2025consumer}
+\bibfield{author}{\bibinfo{person}{{U.S. Bureau of Labor Statistics}}.}
+  \bibinfo{year}{2025}\natexlab{a}.
+\newblock \bibinfo{title}{{Consumer Price Index}: Overview}.
+\newblock \bibinfo{howpublished}{Handbook of Methods}.
+\newblock
+\urldef\tempurl%
+\url{https://www.bls.gov/opub/hom/cpi/home.htm}
+\showURL{%
+\tempurl}
+\newblock
+\shownote{Last modified January 30, 2025. Accessed 2026-11-25}.
+
+
+\bibitem[{U.S. Bureau of Labor Statistics}(2025b)]%
+        {bls2025current}
+\bibfield{author}{\bibinfo{person}{{U.S. Bureau of Labor Statistics}}.}
+  \bibinfo{year}{2025}\natexlab{b}.
+\newblock \bibinfo{title}{{Current Employment Statistics -- National}:
+  Overview}.
+\newblock \bibinfo{howpublished}{Handbook of Methods}.
+\newblock
+\urldef\tempurl%
+\url{https://www.bls.gov/opub/hom/ces/home.htm}
+\showURL{%
+\tempurl}
+\newblock
+\shownote{Last modified February 28, 2025. Accessed 2026-11-25}.
+
+
+\bibitem[{U.S. Bureau of Labor Statistics}(2026a)]%
+        {bls2026eci}
+\bibfield{author}{\bibinfo{person}{{U.S. Bureau of Labor Statistics}}.}
+  \bibinfo{year}{2026}\natexlab{a}.
+\newblock \bibinfo{title}{Employment Cost Index: Calculation}.
+\newblock \bibinfo{howpublished}{Handbook of Methods}.
+\newblock
+\urldef\tempurl%
+\url{https://www.bls.gov/opub/hom/eci/calculation.htm}
+\showURL{%
+\tempurl}
+\newblock
+\shownote{Fixed-weight (modified Laspeyres) index that controls for employment
+  shifts. Accessed 2026-11-25}.
+
+
+\bibitem[{U.S. Bureau of Labor Statistics}(2026b)]%
+        {bls2026job}
+\bibfield{author}{\bibinfo{person}{{U.S. Bureau of Labor Statistics}}.}
+  \bibinfo{year}{2026}\natexlab{b}.
+\newblock \bibinfo{title}{{Job Openings and Labor Turnover Survey}: Overview}.
+\newblock \bibinfo{howpublished}{Handbook of Methods}.
+\newblock
+\urldef\tempurl%
+\url{https://www.bls.gov/opub/hom/jlt/home.htm}
+\showURL{%
+\tempurl}
+\newblock
+\shownote{Last modified July 21, 2026. Accessed 2026-11-25}.
+
+
+\bibitem[{U.S. Bureau of Labor Statistics}(2026c)]%
+        {bls2026occupational}
+\bibfield{author}{\bibinfo{person}{{U.S. Bureau of Labor Statistics}}.}
+  \bibinfo{year}{2026}\natexlab{c}.
+\newblock \bibinfo{title}{{Occupational Employment and Wage Statistics}:
+  Overview}.
+\newblock \bibinfo{howpublished}{Handbook of Methods}.
+\newblock
+\urldef\tempurl%
+\url{https://www.bls.gov/opub/hom/oews/home.htm}
+\showURL{%
+\tempurl}
+\newblock
+\shownote{Last modified September 24, 2026. Accessed 2026-11-25}.
+
+
+\bibitem[{U.S. Bureau of Labor Statistics}(2026d)]%
+        {bls2026quarterly}
+\bibfield{author}{\bibinfo{person}{{U.S. Bureau of Labor Statistics}}.}
+  \bibinfo{year}{2026}\natexlab{d}.
+\newblock \bibinfo{title}{{Quarterly Census of Employment and Wages}:
+  Overview}.
+\newblock \bibinfo{howpublished}{Handbook of Methods}.
+\newblock
+\urldef\tempurl%
+\url{https://www.bls.gov/opub/hom/cew/home.htm}
+\showURL{%
+\tempurl}
+\newblock
+\shownote{Last modified August 31, 2026. Accessed 2026-11-25}.
+
+
+\bibitem[Varma and Simon(2006)]%
+        {varma2006bias}
+\bibfield{author}{\bibinfo{person}{Sudhir Varma} {and} \bibinfo{person}{Richard
+  Simon}.} \bibinfo{year}{2006}\natexlab{}.
+\newblock \showarticletitle{Bias in Error Estimation When Using
+  Cross-Validation for Model Selection}.
+\newblock \bibinfo{journal}{\emph{BMC Bioinformatics}}  \bibinfo{volume}{7}
+  (\bibinfo{year}{2006}), \bibinfo{pages}{91}.
+\newblock
+\href{https://doi.org/10.1186/1471-2105-7-91}{doi:\nolinkurl{10.1186/1471-2105-7-91}}
+
+
+\bibitem[Vovk et~al\mbox{.}(2005)]%
+        {vovk2005algorithmic}
+\bibfield{author}{\bibinfo{person}{Vladimir Vovk}, \bibinfo{person}{Alexander
+  Gammerman}, {and} \bibinfo{person}{Glenn Shafer}.}
+  \bibinfo{year}{2005}\natexlab{}.
+\newblock \bibinfo{booktitle}{\emph{Algorithmic Learning in a Random World}}.
+\newblock \bibinfo{publisher}{Springer}, \bibinfo{address}{New York}.
+\newblock
+\href{https://doi.org/10.1007/b106715}{doi:\nolinkurl{10.1007/b106715}}
+
+
+\end{thebibliography}

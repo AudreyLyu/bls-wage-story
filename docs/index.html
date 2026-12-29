@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Behind the Average: who gets the vote in a wage average | Audrey Lyu</title>
+<meta name="description" content="Tech pay ranks seventh of 19 U.S. industries by the typical county and first by the typical worker. A study of public wage data, with code, paper, app and video.">
+<meta property="og:title" content="Behind the Average">
+<meta property="og:description" content="The ranking of U.S. industries by pay depends on who gets the vote: each county or each worker.">
+<meta property="og:image" content="https://audreylyu.github.io/bls-wage-story/img/video.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230b6b61'/><path d='M7 22h18M9 17h11M11 12h6' stroke='white' stroke-width='3'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+.rank { position: relative; height: 608px; margin: 0 0 6px; }
+.row { position: absolute; left: 0; right: 0; top: 0; height: 32px; display: grid; grid-template-columns: 26px 236px 1fr; gap: 12px; align-items: center; font-size: 16.5px; }
+.row .n { color: var(--soft); text-align: right; font-variant-numeric: tabular-nums; }
+.track { display: flex; align-items: center; gap: 8px; } .fill { height: 17px; background: #c5ced4; border-radius: 0 2px 2px 0; }
+.val { font-variant-numeric: tabular-nums; color: var(--soft); font-size: 15.5px; }
+.row.tech { font-weight: 600; color: var(--ink); } .row.tech .fill { background: var(--accent); } .row.tech .val { color: var(--ink); }
+#say { font-size: 19px; color: var(--ink); min-height: 3.1em; margin-bottom: 18px; }
+@media (max-width: 760px) { .rank { height: 836px; } .row { height: 44px; grid-template-columns: 22px 1fr; grid-template-rows: 22px 16px; gap: 0 10px; font-size: 16px; } .row .track { grid-column: 2; } .fill { height: 12px; } #say { min-height: 4.6em; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="bar" aria-label="Site"><div class="wrap">
+  <a class="home" href="https://audreylyu.github.io/">Audrey Lyu</a>
+  <a href="#findings">Findings</a><a href="#method">Method</a><a href="#video">Video</a><a href="#run">Run it</a>
+</div></nav>
+
+<main id="main">
+<header class="top"><div class="wrap">
+  <h1>Behind the Average</h1>
+  <p class="lede">Which U.S. industries pay the most? The answer depends on who gets the vote. Count every county once and tech ranks seventh. Count every worker once and tech ranks first.</p>
+  <ul class="links">
+    <li class="main"><a href="https://behind-the-average-195621502085.us-central1.run.app">Open the live app</a></li>
+    <li><a href="paper.pdf">Read the paper</a></li>
+    <li><a href="https://github.com/AudreyLyu/bls-wage-story">See the code</a></li>
+    <li><a href="https://youtu.be/peWPuoM-YkU">Watch the video</a></li>
+  </ul>
+</div></header>
+
+<section aria-labelledby="h-rank"><div class="wrap">
+  <h2 id="h-rank">Same data, two rankings</h2>
+  <div class="switch" role="group" aria-label="Who gets the vote">
+    <button type="button" data-k="county" aria-pressed="true">One county, one vote</button>
+    <button type="button" data-k="worker" aria-pressed="false">One worker, one vote</button>
+  </div>
+  <p id="say" aria-live="polite"></p>
+  <div class="rank" id="rank"></div>
+  <noscript><p>This chart needs JavaScript. The same numbers are in <a href="sector_averages.csv">this table</a>.</p></noscript>
+  <figcaption>Average weekly wage in 2024, 19 private industries. By county: the median of county averages. By worker: total pay divided by total employment. Source: Bureau of Labor Statistics, Quarterly Census of Employment and Wages. <a href="sector_averages.csv">Download the numbers</a>.</figcaption>
+</div></section>
+
+<section id="findings"><div class="wrap">
+  <h2>What the data shows</h2>
+  <div class="findings">
+    <div class="finding">
+      <div><h3>Average pay jumped in April 2020 because low-paid workers lost their jobs</h3>
+      <p>Hourly earnings rose 5.3% between February and April while 14.4% of payroll jobs disappeared. The people who left the average were mostly at the bottom of it.</p></div>
+      <figure class="frame"><img src="img/april2020.svg" alt="Line chart indexed to February 2020. Average hourly earnings jump to 105 in April 2020 while payroll jobs fall to 86."></figure>
+    </div>
+    <div class="finding">
+      <div><h3>Job clusters raise pay for software developers, but not for most occupations</h3>
+      <p>Developers earn more where their jobs concentrate. Across 255 occupations, the middle correlation between clustering and pay is close to zero (−0.09).</p></div>
+      <figure class="frame"><img src="img/clusters.svg" alt="Histogram of 255 occupations. The median correlation between job clustering and pay premium is minus 0.09; software developers sit far to the right."></figure>
+    </div>
+    <div class="finding">
+      <div><h3>A county’s structure predicts most of its wage level</h3>
+      <p>Gradient boosting explains 78% of the variation in log wages for 626 counties it never saw. The best simple rule, the median for each industry and state, explains 68%. The model still underpredicts the richest hubs, such as finance in Manhattan.</p></div>
+      <figure class="frame"><img src="img/models.svg" alt="Prediction error on unseen counties: gradient boosting 0.235, random forest 0.245, ridge 0.257, sector by state median 0.282, sector median 0.301."><figcaption>Error on unseen counties, lower is better. Filled dots: held-out counties with 95% intervals. Hollow dots: cross-validation.</figcaption></figure>
+    </div>
+  </div>
+</div></section>
+
+<section id="method"><div class="wrap">
+  <h2>How it was done</h2>
+  <dl class="steps">
+    <div><dt>Collect</dt><dd>Six public BLS programs: 18 monthly series, wages for 3,143 counties and 19 industries, and pay percentiles for 831 occupations.</dd></div>
+    <div><dt>Clean</dt><dd>Nine steps, each logged with the problem and the rows affected. Missing October 2025 prices stay missing.</dd></div>
+    <div><dt>Verify</dt><dd>County-built averages land within −5.7% to +3.5% of the official national figure, and the gaps are explained.</dd></div>
+    <div><dt>Model</dt><dd>Whole counties are held out, so a county’s other industries cannot leak its wage level. Tuned with grouped cross-validation.</dd></div>
+    <div><dt>Test</dt><dd>31 automated checks cover the cleaning rules, both averages, the charts, the model and every control in the app.</dd></div>
+    <div><dt>Deploy</dt><dd>A Plotly Dash app with 19 interactive charts and a wage prediction tool, running in a container on Google Cloud.</dd></div>
+  </dl>
+</div></section>
+
+<section aria-labelledby="h-app"><div class="wrap">
+  <h2 id="h-app">Try a prediction</h2>
+  <div class="finding">
+    <div><p>Pick a county and an industry, change the number of workers, and see the predicted wage with its 80% interval.</p>
+    <ul class="links"><li><a href="https://behind-the-average-195621502085.us-central1.run.app/model">Open the prediction tool</a></li></ul></div>
+    <a class="frame" href="https://behind-the-average-195621502085.us-central1.run.app/model"><img src="img/app.png" alt="The app’s prediction tool for manufacturing in Wayne County, Michigan: predicted weekly wage $1,791, actual $1,752."></a>
+  </div>
+</div></section>
+
+<section id="video"><div class="wrap">
+  <h2>Video walkthrough</h2>
+  <a class="video" href="https://youtu.be/peWPuoM-YkU"><img src="img/video.jpg" alt=""><span>Watch on YouTube, 13:38</span></a>
+</div></section>
+
+<section id="run"><div class="wrap">
+  <h2>Run it yourself</h2>
+<pre>git clone https://github.com/AudreyLyu/bls-wage-story
+cd bls-wage-story
+conda env create -f environment.yml
+conda activate bls-wage-story
+pip install -e . --no-deps
+make test
+make app</pre>
+  <p>The data is included, so this works offline. <code>make fetch</code> downloads it again from the source.</p>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <p>By Audrey Lyu, 2026. This began as the individual final project of Computing Platforms for Data Science (DSE 6000) at Wayne State University.</p>
+  <p>Data: U.S. Bureau of Labor Statistics and U.S. Census Bureau.</p>
+</div></footer>
+<script src="data.js"></script>
+<script>
+const box = document.getElementById("rank"), say = document.getElementById("say"), top_ = 3500;
+const text = {
+  county: "Tech ranks seventh. Its typical county pays $1,238 a week.",
+  worker: "Tech ranks first. Its typical worker earns $3,394 a week, 174% more, because seven counties pay half of the tech payroll reported by county."
+};
+const rows = SECTORS.map(s => {
+  const el = document.createElement("div");
+  el.className = "row" + (s.name.startsWith("Information") ? " tech" : "");
+  el.innerHTML = '<span class="n"></span><span class="name"></span><span class="track"><span class="fill"></span><span class="val"></span></span>';
+  el.querySelector(".name").textContent = s.name;
+  box.appendChild(el);
+  return { s, el };
+});
+let key = "county";
+function draw() {
+  const h = matchMedia("(max-width: 760px)").matches ? 44 : 32;
+  [...rows].sort((a, b) => b.s[key] - a.s[key]).forEach((r, i) => {
+    r.el.style.transform = `translateY(${i * h}px)`;
+    r.el.querySelector(".n").textContent = i + 1;
+    r.el.querySelector(".fill").style.width = `calc((100% - 64px) * ${r.s[key] / top_})`;
+    r.el.querySelector(".val").textContent = "$" + r.s[key].toLocaleString("en-US");
+  });
+  say.textContent = text[key];
+}
+document.querySelectorAll(".switch button").forEach(b => b.addEventListener("click", () => {
+  key = b.dataset.k;
+  document.querySelectorAll(".switch button").forEach(x => x.setAttribute("aria-pressed", x === b));
+  draw();
+}));
+addEventListener("resize", draw);
+draw();
+</script>
+</body>
+</html>

@@ -1,0 +1,174 @@
+\section{Results}\label{sec:results}
+
+\subsection{Time: the average that rose when jobs vanished (RQ1)}
+\begin{figure*}[t]\centering
+\includegraphics[width=\textwidth]{\FigDir/fig_time.pdf}
+\caption{\textbf{Pay kept up with prices on average, and the lowest-paid supersector gained most.} (a) Average hourly
+earnings and CPI indexes since January 2019 (gray band: October 2025, not collected). (b) Real hourly pay, 2019 vs
+2025 annual averages, CES supersectors (colors mark the focus sector each one contains). (c) JOLTS quits and layoffs;
+the 2020 layoff spike is off scale.}\label{fig:time}
+\end{figure*}
+From January 2019 to December 2025, average hourly pay rose \WagesSince\% while all-items prices rose
+\PricesSince\%, but shelter (+\ShelterSince\%) and food (+34\%) rose as fast as pay (\cref{fig:time}a), and energy rose
+40\%. Average hourly earnings move with the mix of jobs, so we also checked the Employment Cost Index, which holds
+that mix fixed~\cite{bls2026eci}: from December 2018 to December 2025 private wages and salaries rose \EciSame\% by the
+ECI against \AheSame\% by average hourly earnings and \CpiSame\% for prices, so pay kept up, but only just. The ECI
+also rose just \EciCovid\% from March to June 2020, when average hourly earnings rose \AheCovid\%. The April 2020 spike is the first average in this study that describes no one: pay stood \AprPay\% above
+February while \AprJobsM{} million payroll jobs disappeared (\cref{fig:teaser}a), the composition effect that BLS
+itself reported~\cite{bls2020employment}. Real pay grew most at the bottom (\cref{fig:time}b). Monthly earnings exist
+only for CES supersectors, which are broader than our focus sectors: real pay in \chip{hosp}Leisure \& Hospitality,
+which contains Hospitality \& Food, rose 9.5\% and nonsupervisory workers gained 5.8\%, while \chip{tech}Information,
+which contains Tech, fell 1.2\% and \chip{mine}Mining \& Logging 5.1\%. Month by month, Leisure \& Hospitality has led
+the real-pay race since July 2021; at the June 2022 inflation peak, real pay relative to January 2019 was $-4.5\%$ in
+Information and $-6.2\%$ in Mining \& Logging but $+5.6\%$ in Leisure \& Hospitality. The quitting wave is consistent
+with this timing (\cref{fig:time}c): quits peaked at 4.5 million a month in April 2022, in the tight labor market in
+which low-wage workers gained leverage~\cite{autor2023unexpected,hobijn2022great}.
+
+\subsection{Place: the typical county vs the typical worker (RQ2)}
+\begin{figure*}[t]\centering
+\includegraphics[width=\textwidth]{\FigDir/fig_place.pdf}
+\caption{\textbf{The gap between the two votes is concentration.} (a) Cumulative share of each sector's disclosed
+county payroll paid by its top-$N$ counties; the number in the legend is $N_{50}$ (*all industries includes
+government). (b) Typical county (open) and typical worker (filled) for all 19 private sectors, sorted by the gap $g_s$
+of \cref{eq:paired}.}\label{fig:place}
+\end{figure*}
+The gap is positive in every sector (\cref{fig:place}b, \cref{tab:gap}) and largest where high-paying jobs cluster.
+Tech's typical county pays \TechCounty{} a week but its typical worker earns \TechWorker{} (+\TechGap\%); only 38 of
+2,279 counties pay tech workers as much as the typical tech worker earns. \Cref{eq:split} shows that this is a change
+of vote, not a quirk of the median: the county mean is only \TechSkew\% above the county median, re-weighting by
+employment multiplies it by a further \TechWeightingX{} (+\TechWeighting\%), and the employment-weighted \emph{median}
+county wage, \TechWorkerMedian, still sits
+\TechWorkerMedianGap\% above the typical county. Finance (+\FinGap\%) and Arts \& Recreation (+111\%, still +98\%
+without Los Angeles) follow, while Manufacturing (+\MfgGap\%) sits below the all-industry gap (+\AllGap\%) and
+agriculture shows almost none (+0.4\%), with a pure weighting effect that is even negative (\AgWeighting\%).
+
+Concentration is the mechanism (\cref{fig:place}a, \cref{tab:conc}). Half of the tech payroll that BLS discloses by
+county is paid in $N_{50}=\TechHalf$ counties, against \AllHalf{} for all industries and \MfgHalf{} for manufacturing.
+Disclosed counties hold \TechDisclosed\% of the official national tech payroll; measured against that national total,
+which also counts workers without a county and in suppressed counties, the top seven counties pay \TechTopSevenUS\%,
+\TechNfiftyUS{} counties reach half, and Santa Clara alone pays \SantaClaraUS\%. Mining shows the opposite pattern:
+oil-field work pays well in rural counties, so mining ranks third by county and fifth by worker, and Harris County
+(Houston) adds to its +\MiningGap\% gap, which would be +44\% without it. Across states the tech gap is largest where a
+few metros dominate a large state (Washington +305\%, California +277\%, New York +175\%). Across the 19 sectors, the
+weighting factor of \cref{eq:split} rises as concentration rises: its Spearman correlation with $N_{50}$ is
+\RhoWN{} on disclosed payroll and \RhoWNUS{} against the national totals ($p\le\PWN$).
+
+\textbf{Verification.} Our county-built averages land within \RecMin\% to \RecMax\% of the official \texttt{US000}
+figure for every sector (\cref{tab:rec}). Suppressed counties are the obvious cause, but records
+without a county are often the larger part of \cref{eq:rec}: for all industries nothing is suppressed, and the whole
+gap is 5.5 million workers whom states could not place in a county and who earn about \$2,200 a week. The direction
+of each sector's error is explained by the pay of its missing workers; Wholesale's unknown-county workers earn about
+\$3,030 a week, and our figure is 5.7\% low. At the state level, 955 state-sector pairs have a median difference of
+$-0.45\%$.
+
+\subsection{Position: the ladder inside a job (RQ3, RQ4)}
+\begin{figure*}[t]\centering
+\includegraphics[width=\textwidth]{\FigDir/fig_position.pdf}
+\caption{\textbf{Ladders are longest in knowledge jobs, and clustering pays mainly there.} (a) 90th/10th percentile
+pay ratio for every occupation in six families with a published 90th percentile (purple: family median; top-coded
+occupations excluded). (b) Software developers across 117 metros: location quotient vs pay premium (dot area:
+employment). (c) Correlation between log LQ and pay premium for 255 occupations present in at least 20
+metros.}\label{fig:position}
+\end{figure*}
+Across 826 occupations the median 90/10 ratio is 2.3; Computer \& Mathematical and Business \& Financial families
+reach 2.8, while Production and Food Preparation sit at 1.9 (\cref{fig:position}a). For software developers, pay rises
+with concentration ($r=0.53$ across 117 metros; San Jose, seven times as concentrated as the nation, pays 56\% above
+the national median). Generalizing from that one occupation would mislead, because developers rank \DevRank{}th of
+\OccN{} by this correlation (\cref{fig:position}c). Across all occupations the median correlation is $-0.09$;
+\OccSigPos{} are significantly positive and \OccSigNeg{} significantly negative (Fisher $z$, $p<0.05$), and their spread
+(SD \OccSD) is about twice what sampling noise alone would produce (\OccNoise). The differences are systematic by
+family: clustering goes with higher pay in Computer \& Mathematical (median $r=\FamCompMath$) and Business \& Financial
+occupations (\FamBusiness), and with lower pay for Healthcare Practitioners (\FamHealth) and Installation \& Repair
+workers (\FamInstall). The premium is a knowledge-work pattern, consistent with the concentration of innovation work
+in a few metros~\cite{moretti2012new,moretti2021effect} and with the sectors that show the largest place gaps.
+
+\subsection{Prediction: what structure can and cannot explain (RQ5)}
+\begin{table}[t]\centering\footnotesize\setlength{\tabcolsep}{2.4pt}
+\caption{\textbf{Held-out results on \NTestCounties{} unseen counties} (log weekly wage, one vote per county-sector).
+CV RMSE is grouped five-fold cross-validation on training counties; brackets are 95\% county-cluster bootstrap
+intervals ($B=\Boot$).}\label{tab:results}
+\resizebox{\columnwidth}{!}{\input{../generated/tab_results.tex}}
+\end{table}
+\begin{figure*}[t]\centering
+\includegraphics[width=\textwidth]{\FigDir/fig_model.pdf}
+\caption{\textbf{Gradient boosting wins on unseen counties, and sector carries most of the signal.} (a) Held-out
+RMSE with 95\% bootstrap intervals (filled) and the grouped-CV estimate (hollow). (b) RMSE increase when one feature
+group is removed and the model refit (square-root axis; bars: 95\% CI, truncated at zero). (c) Held-out RMSE when training on a
+fraction of the training counties (band: range over three draws).}\label{fig:model}
+\end{figure*}
+
+\textbf{Main result.} Gradient boosting predicts the log sector wage of an unseen county with RMSE \TestRMSE{}
+\RMSECI, $R^2=\TestRtwo$ \RtwoCI{} and a mean absolute error of \TestMAE{} a week per county-sector \MAECI{} (95\%
+CIs), and \WithinTwenty\% of its predictions fall within $\pm$20\% (\cref{tab:results}). It beats the strongest
+baseline, the sector $\times$ state median, by \DeltaBase{} RMSE (paired 95\% CI \DeltaBaseCI; \DeltaBaseMAE{} a week in
+MAE) and the random forest by \DeltaRF{} \DeltaRFCI; both paired intervals exclude zero. No simpler model's CV error
+falls within one fold standard deviation of the best, so the selection rule keeps gradient boosting.
+
+\textbf{Two votes for the model.} Scoring the same held-out cells with one vote per worker changes the comparison
+(\cref{tab:votes}). Gradient boosting's RMSE falls to \WRMSEhgb{} and its mean absolute percentage error to
+\WMAPEhgb\%, while the sector $\times$ state baseline worsens to \WRMSEbase{} (\WMAPEbase\%). Its advantage over that
+rule therefore grows from \CCut\% per cell to \WCut\% per worker: group medians fail exactly where most workers are,
+in large, high-wage counties, which is where structure is most informative.
+\begin{table}[t]\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\caption{\textbf{The model scored with both votes.} Held-out error with one vote per county-sector cell vs one vote per
+worker (employment-weighted); MAPE is the mean absolute percentage error of the weekly wage.}\label{tab:votes}
+\resizebox{\columnwidth}{!}{\input{../generated/tab_votes.tex}}
+\end{table}
+
+\textbf{What the model uses.} The ablation (\cref{fig:model}b, \cref{tab:ablation}) shows that sector carries most
+of the signal: removing it raises RMSE by \AblSector, about fourteen times the next group, state (\AblState).
+Permutation importance on held-out counties agrees (sector \ImpSector{} log points, state \ImpState, each scale
+feature 0.011 to 0.024). Sector and state alone reproduce the sector $\times$ state baseline almost exactly, and the
+five structural features together cut RMSE by \AblStruct{}. Workplace size and the sector's local scale each add a
+little (+\AblWorkplace{} and +0.005), while removing county size and density costs nothing (\AblDensity, CI
+\AblDensityCI) even though partial dependence (\cref{fig:diagnostics}c,d) shows predicted wages rising by about 10\%
+with density between its 5th and 95th percentiles. The two views answer different questions: leave-one-group-out
+measures information that no other feature carries, and when density and county size are removed together the
+refit model recovers most of their information from the sector's local employment (correlation 0.67 with density),
+while partial dependence varies one feature and extrapolates along correlated ones~\cite{apley2020visualizing}.
+
+\textbf{Data size and validation protocol.} The learning curve (\cref{fig:model}c) falls steadily for gradient
+boosting, from \LCsmall{} with \LCsmallN{} training counties to \LCfull{} with all of them, while ridge flattens
+early (\LCridgeSmall{} to \LCridgeFull) because its additive form cannot represent sector-specific effects of scale.
+\Cref{tab:protocol} compares validation schemes with the error on truly unseen counties. In our outer split, random
+row-wise cross-validation understates the held-out error by \ProtoRandomOpt\% and county-grouped cross-validation by
+\ProtoCountyOpt\%; over five repeated outer splits the averages are \RepRandom\% ($\pm$\RepRandomSD) and
+\RepCounty\% ($\pm$\RepCountySD), so in these data the difference is within split-to-split variation. Grouping matters
+little here because no feature identifies a county, yet it remains the safe default for structured
+data~\cite{roberts2017cross}, and grouping by state answers a harder question (unseen states). A leaky feature, the
+county's all-industry wage, would lower the cross-validated error by \LeakGain\% and the held-out error by a similar
+amount, because it is available in both; it is excluded because it does not exist for a county whose payroll is
+unknown.
+
+\begin{table}[t]\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\caption{\textbf{Ablation by feature group} (held-out RMSE; $\Delta$ vs the full model with paired 95\% bootstrap
+CI). The last row is a separate experiment that removes all five structural features at once.}\label{tab:ablation}
+\resizebox{\columnwidth}{!}{\input{../generated/tab_ablation.tex}}
+\end{table}
+\begin{table}[t]\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\caption{\textbf{How optimistic is each validation scheme?} CV optimism is (held-out $-$ CV)/held-out on our outer
+split; the last column is the mean $\pm$ SD over five repeated outer county splits, with hyper-parameters tuned once
+on the original split (positive: the scheme understates the error).}\label{tab:protocol}
+\resizebox{\columnwidth}{!}{\input{../generated/tab_protocol.tex}}
+\end{table}
+
+\begin{figure*}[t]\centering
+\includegraphics[width=\textwidth]{\FigDir/fig_diagnostics.pdf}
+\caption{\textbf{Diagnostics on held-out counties.} (a) Predicted vs actual weekly wage (log scale; shaded:
+$\pm$20\%). (b) Empirical vs nominal coverage of prediction intervals; vertical bars span the per-sector coverage.
+(c, d) Partial dependence of the predicted wage on workplace size and job density (computed on training
+counties).}\label{fig:diagnostics}
+\end{figure*}
+
+\textbf{Calibration and failure modes.} Per-sector residual intervals reach \Coverage\% empirical coverage at the 80\%
+level and, unlike pooled intervals with the same overall coverage, they stay calibrated within sectors: the mean
+absolute deviation of sector coverage from 80\% is \CalSectorMAD{} points against \CalPooledMAD{} for pooled
+intervals, whose sector coverage ranges from \CalPooledMin\% to \CalPooledMax\% (\cref{fig:diagnostics}b). Errors are
+largest for small cells (median absolute error 22\% below 50 workers vs 8\% above 5,000) and differ by sector: Tech
+(19\%), Arts \& Recreation (19\%) and Management of Companies (17\%) are hardest, Retail (6\%) and Hospitality \& Food
+(7.5\%) easiest (\cref{fig:error}, appendix). Across sectors, the median error rises with the concentration gap
+(Spearman $\rho=\RhoGap$, $p=\PGap$) but falls more strongly with cell size ($\rho=\RhoCell$), and holding cell size
+fixed the association with concentration weakens ($\rho=\RhoPartial$, $p=\PPartial$). Even after refitting on all
+counties, which includes them, the model underpredicts superstar hubs such as Manhattan finance (by 36\%) and Santa
+Clara tech (by 26\%). Structure predicts pay best for large cells where pay follows population, which is also where
+most workers are.

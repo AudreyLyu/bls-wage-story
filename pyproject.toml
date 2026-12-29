@@ -1,0 +1,26 @@
+[project]
+name = "blsstory"
+version = "0.1.0"
+description = "Behind the Average: a BLS labor-market data story in Plotly Dash"
+requires-python = ">=3.12"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-p no:dash"   # dash ships a pytest plugin we do not use
+# DataTable still works in the pinned Dash 4; its removal is announced for a future major version
+filterwarnings = ["ignore::DeprecationWarning:dash.development.base_component"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+# correctness only: syntax errors, pyflakes (undefined/unused names), common bug patterns
+select = ["E9", "F", "B"]

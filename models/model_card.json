@@ -1,0 +1,122 @@
+{
+  "best_key": "hgb",
+  "best_model": "Gradient boosting (HistGB)",
+  "best_params": {
+    "model__l2_regularization": 1.0,
+    "model__learning_rate": 0.02,
+    "model__max_iter": 800,
+    "model__max_leaf_nodes": 31
+  },
+  "selection": "lowest CV RMSE: Gradient boosting (HistGB) (0.2314); one-SE threshold 0.2362; selected the simplest model under it: Gradient boosting (HistGB)",
+  "features": [
+    "industry_label",
+    "state",
+    "log_workers_per_estab",
+    "log_sector_emp",
+    "sector_emp_share",
+    "log_county_emp",
+    "log_job_density"
+  ],
+  "target": "log(annual_avg_wkly_wage)",
+  "split": "GroupShuffleSplit by county, 80/20",
+  "cv": "GroupKFold(5) by county within train",
+  "seed": 42,
+  "n_train": 32224,
+  "n_test": 7967,
+  "n_train_counties": 2503,
+  "n_test_counties": 626,
+  "interval": {
+    "level": 0.8,
+    "method": "per-sector 10th/90th pct of out-of-fold log residuals",
+    "test_coverage": 0.8055729885778837,
+    "quantiles": {
+      "Accommodation_Food_Services": {
+        "q10": -0.15447,
+        "q90": 0.15061
+      },
+      "Administrative_Waste_Services": {
+        "q10": -0.26176,
+        "q90": 0.29962
+      },
+      "Agriculture_Forestry_Fishing": {
+        "q10": -0.25184,
+        "q90": 0.25885
+      },
+      "Arts_Entertainment_Recreation": {
+        "q10": -0.34879,
+        "q90": 0.37298
+      },
+      "Construction": {
+        "q10": -0.16726,
+        "q90": 0.17974
+      },
+      "Educational_Services_Private": {
+        "q10": -0.36589,
+        "q90": 0.3529
+      },
+      "Finance_Insurance": {
+        "q10": -0.19894,
+        "q90": 0.20852
+      },
+      "Healthcare_Social_Assistance": {
+        "q10": -0.20026,
+        "q90": 0.18325
+      },
+      "Information_Tech_Media": {
+        "q10": -0.37707,
+        "q90": 0.39344
+      },
+      "Management_of_Companies": {
+        "q10": -0.41263,
+        "q90": 0.42111
+      },
+      "Manufacturing": {
+        "q10": -0.21579,
+        "q90": 0.24223
+      },
+      "Mining_Oil_Gas": {
+        "q10": -0.29698,
+        "q90": 0.34661
+      },
+      "Other_Services": {
+        "q10": -0.24608,
+        "q90": 0.23801
+      },
+      "Professional_Scientific_Technical": {
+        "q10": -0.24614,
+        "q90": 0.25598
+      },
+      "Real_Estate_Rental_Leasing": {
+        "q10": -0.29153,
+        "q90": 0.33454
+      },
+      "Retail_Trade": {
+        "q10": -0.13336,
+        "q90": 0.13856
+      },
+      "Transportation_Warehousing": {
+        "q10": -0.23716,
+        "q90": 0.25333
+      },
+      "Utilities": {
+        "q10": -0.24386,
+        "q90": 0.2514
+      },
+      "Wholesale_Trade": {
+        "q10": -0.22947,
+        "q90": 0.253
+      }
+    }
+  },
+  "test": {
+    "rmse_log": 0.2348840882852403,
+    "mae_log": 0.16174338206153843,
+    "r2_log": 0.7809384128423607,
+    "rmse_usd": 394.8840802769322,
+    "mae_usd": 186.82355739951316,
+    "r2_usd": 0.6114250089522094,
+    "median_ape_pct": 11.452428614913245,
+    "within_10pct": 45.173842098656955,
+    "within_20pct": 72.21036776703905
+  }
+}

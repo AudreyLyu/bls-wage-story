@@ -1,0 +1,6 @@
+key,model,best_params,cv_rmse_log,cv_rmse_log_sd,fit_seconds
+hgb,Gradient boosting (HistGB),"{""model__l2_regularization"": 1.0, ""model__learning_rate"": 0.02, ""model__max_iter"": 800, ""model__max_leaf_nodes"": 31}",0.23143521340945958,0.004716761442734131,47.81503016699571
+rf,Random forest,"{""model__max_features"": 0.7, ""model__min_samples_leaf"": 5}",0.24196275968315978,0.004059911822460297,34.40351404203102
+ridge,Ridge regression,"{""model__alpha"": 1}",0.24983974335780829,0.00429939771642736,2.4621215000515804
+base_sector_state,Baseline: sector × state median,{},0.2779501436204676,0.0033452361393082335,0.0
+base_sector,Baseline: sector median,{},0.2992295102796684,0.002593465148434567,0.0

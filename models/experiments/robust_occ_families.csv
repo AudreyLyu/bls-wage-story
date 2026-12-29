@@ -1,0 +1,20 @@
+family,n_occ,median_r
+Computer & Mathematical,11,0.326820100068163
+Business & Financial,19,0.25004399520020526
+"Arts, Design & Media",5,0.1800408983434831
+Architecture & Engineering,9,0.13334474445435324
+Building & Grounds Maintenance,5,0.05906129470969669
+Production,20,0.023964385482416712
+Transportation & Material Moving,14,-0.0065202299663295864
+Educational Instruction,18,-0.014714962205811937
+Community & Social Service,7,-0.03876675088762382
+Management,19,-0.053503837530851084
+Sales,12,-0.10534750750394767
+Healthcare Support,8,-0.10818218103958395
+Food Preparation & Serving,13,-0.12932230069233822
+Personal Care & Service,10,-0.17228788470152132
+Office & Administrative Support,29,-0.18561135586442423
+Protective Service,7,-0.19126541690698864
+Construction & Extraction,11,-0.2590442407112292
+Healthcare Practitioners,20,-0.3347811906342151
+Installation & Repair,13,-0.4534941216423633

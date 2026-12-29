@@ -1,0 +1,57 @@
+\section{Introduction}\label{sec:intro}
+When a news report says that American pay rose, it quotes an average: average hourly earnings from the Current
+Employment Statistics, or the average weekly wage from the Quarterly Census of Employment and
+Wages~\cite{bls2025current,bls2026quarterly}. Readers, and often analysts, take that number as the pay of a typical
+worker. Economists have long known that this reading can fail. \citet{solon1994measuring} showed that aggregate real-wage
+series understate their own procyclicality because recessions remove low-wage workers from the average, and
+\citet{robinson1950ecological} showed that correlations among areal aggregates can differ in sign from the individual
+correlations they seem to describe. \citet{openshaw1984modifiable} systematized the general problem: statistics computed on
+areal units change with the units themselves.
+
+However, these warnings are usually taught one at a time, each on its own dataset. A practitioner who builds a dashboard
+from public BLS files still faces a question that none of them answers for the statistics actually published: how
+far does a conclusion move when the unit that gets the vote changes, and in which sectors does it move most? The
+answer is not obvious, because the units differ silently across programs: a county file invites an average of counties, a payroll total
+invites an average of workers, and a monthly series averages whoever is employed that month. An average is a
+weighting choice. Holding the data fixed while changing who gets the vote isolates that choice, and once
+skew across counties is separated out, the size of the resulting gap tracks how concentrated pay is.
+
+We therefore re-examine the typical-worker reading at three scales of one labor market. For 19 private sectors in
+\NCounties{} counties we compare \emph{one county, one vote} with \emph{one worker, one vote}; for 2015--2025 we
+compare the monthly average with the workforce it averages; and for \NMetros{} metro areas we compare the
+association between clustering and pay within single occupations with its typical value across occupations. We
+reconcile the county-built estimates with BLS's own national totals and then ask a predictive question under
+county-grouped validation: how well does a county-sector's structure predict its wage when the county has never
+been seen? Five research questions organize the study:
+\begin{enumerate}[label=\textbf{RQ\arabic*},leftmargin=2.6em,itemsep=0pt,topsep=2pt]
+\item \textbf{Time.} Did pay keep up with prices through the 2020 shock and the 2021--23 inflation surge, and whose pay did?
+\item \textbf{Place.} How far apart are the typical county and the typical worker in each sector, and why?
+\item \textbf{Position.} How wide is the pay ladder inside a single occupation?
+\item \textbf{Position $\times$ place.} Do metros where an occupation clusters pay that occupation more?
+\item \textbf{Prediction.} How well does structure predict the sector wage of an unseen county?
+\end{enumerate}
+
+The two votes disagree most where pay is concentrated. Tech's typical worker earns \TechGap\% more than its
+typical county pays because \TechHalf{} counties pay half of the tech payroll that BLS publishes by county, so the
+ranking of sectors flips, with tech seventh by county and first by worker (\cref{fig:teaser}c); the county mean
+is only \TechSkew\% above the county median, so nearly all of the gap is the change of vote. Time shows that weights matter too: between
+February and April 2020 average hourly pay rose \AprPay\% while \AprJobsM{} million payroll jobs disappeared, and over
+2019--2025 the lowest-paid supersector gained the most real pay, although holding the job mix fixed narrows the lead
+of pay over prices from \AheSame{} vs \CpiSame{} percent to \EciSame{} vs \CpiSame{} percent. The clustering premium is positive for software
+developers ($r=0.53$) but negative for the median occupation ($r=-0.09$ across 255). Our county-built averages match
+the official national figures within six percent, and the gap decomposes into records without a county and a
+suppression residual. A gradient-boosting model predicts unseen counties with $R^2=\TestRtwo$ on log wages (95\% CI
+\RtwoCI), lowering error by \DeltaBase{} log points (95\% CI \DeltaBaseCI) relative to the best group-median rule.
+Scored with one vote per worker instead of one per county-sector, its advantage over that rule grows from \CCut\% to
+\WCut\%.
+
+The lesson is practical: reporting both votes costs one line of code, and the ratio between them is a free
+diagnostic of concentration. Our contributions are:
+\begin{itemize}[leftmargin=1.1em,itemsep=1pt,topsep=2pt]
+\item a \textbf{paired-estimand analysis} of U.S.\ pay across time, place and position that separates skew from
+weighting and decomposes the gap to official totals into unknown-county records and a suppression residual;
+\item a \textbf{county-grouped predictive audit} scored with both votes, with cluster-bootstrap uncertainty, a
+feature-group ablation, repeated comparisons of validation protocols and calibrated per-sector prediction intervals;
+\item an \textbf{open, tested system}: a nine-step cleaning pipeline and an animated narrative application whose 19
+interactive charts let readers explore both votes themselves.
+\end{itemize}

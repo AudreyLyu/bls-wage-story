@@ -1,0 +1,8 @@
+feature,label,importance,sd
+industry_label,Sector,0.4182931511895994,0.0014047031960143469
+state,State,0.02917111924767498,0.0008926565794475189
+log_sector_emp,Sector employment in the county,0.024358424430748333,0.0008240576769772564
+sector_emp_share,Sector's share of county jobs,0.0176257904461541,0.0005966674025610074
+log_county_emp,County size (total jobs),0.011900915788713495,0.000541748916309691
+log_job_density,Job density (jobs per sq. mile),0.01164503771597348,0.0006236932507992406
+log_workers_per_estab,Workplace size (workers per establishment),0.010797855155348776,0.0005576305852697912
